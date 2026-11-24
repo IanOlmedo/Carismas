@@ -51,7 +51,7 @@ Object.assign(FICHAS, {
           <li><span class="y">1899</span><div class="ev"><b>Los frailes descalzos en Argentina</b>El 10 de febrero desembarcan en Buenos Aires tres frailes enviados desde Castilla.</div></li>
           <li><span class="y">2026</span><div class="ev"><b>800 años</b>La familia carmelitana celebra el aniversario de <em>Ut vivendi normam</em>.</div></li>
         </ol>
-        <p class="note">Fechas de 1226, 1247, 1562, 1568, 1628, 1899 y 2026 verificadas en fuentes de la Orden y de prensa. Las de 1291, 1452, 1577 y 1593 son de conocimiento general en la historia de la Orden; no las verifiqué hoy con una fuente puntual.</p>` },
+        <p class="note">Fechas de 1226, 1247, 1562, 1568, 1628, 1899 y 2026 verificadas en fuentes de la Orden y de prensa. Las de 1291, 1452, 1577 y 1593 son de conocimiento general en la historia de la Orden; no fueron verificadas con una fuente puntual.</p>` },
 
       { id:"carisma", titulo:"Carisma principal", estado:"g", html:`
         <p>La Regla resume todo en una frase: vivir <strong>[[obsequio|“en obsequio de Jesucristo”]]</strong> y servirle con corazón puro y buena conciencia. De ahí nacen tres rasgos que todos los carmelitas reconocen como propios:</p>
@@ -73,7 +73,7 @@ Object.assign(FICHAS, {
           <li><strong>Santa Teresa Benedicta de la Cruz (Edith Stein):</strong> la búsqueda de la verdad lleva a Cristo, y la cruz abrazada con amor es fecunda.</li>
         </ul>
         <p style="margin-top:14px">Elementos concretos de la vida diaria: dos horas de oración mental al día en los monasterios teresianos, la [[liturgia-horas|Liturgia de las Horas]], silencio, soledad, lectura de la Palabra, devoción mariana y el uso del [[escapulario|escapulario]].</p>
-        <p class="note">Lo de las dos horas diarias de oración mental es una práctica conocida de la tradición teresiana; puede variar entre comunidades y no lo verifiqué con las constituciones actuales.</p>` },
+        <p class="note">Lo de las dos horas diarias de oración mental es una práctica conocida de la tradición teresiana; puede variar entre comunidades y no fue verificado con las constituciones actuales.</p>` },
 
       { id:"mision", titulo:"Misión y apostolados", estado:"g", html:`
         <p>La misión del Carmelo es, ante todo, <strong>orar por la Iglesia y por el mundo</strong>, y enseñar a otros a orar. Cada rama lo vive de manera distinta:</p>
@@ -115,7 +115,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Rafael Kalinowski</b><span class="d">1835 – 1907 · Polonia</span><p>Ingeniero y militar, preso en Siberia, luego carmelita descalzo y gran confesor. Canonizado en 1991.</p><div class="tags"><span>Converso</span></div></div>
           <div class="saint"><b>San Simón Stock</b><span class="d">siglo XIII · Inglaterra</span><p>Superior general de la Orden en el período de su llegada a Europa. Ligado a la tradición del escapulario.</p><div class="tags"><span>O.Carm.</span></div></div>
         </div>
-        <p class="note">Fechas de vida y de canonización de conocimiento general; no las verifiqué hoy una por una. Si querés usarlas en una charla, avisame y las chequeo.</p>` },
+        <p class="note">Fechas de vida y de canonización de conocimiento general; no fueron verificadas una por una. Conviene confirmarlas antes de usarlas en una charla.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <p>Hay más de una forma de “ser carmelita”. Depende del llamado de cada uno:</p>
@@ -157,7 +157,7 @@ Object.assign(FICHAS, {
           <li><strong>Carmelitas de la Antigua Observancia (O.Carm.):</strong> presentes desde 1920. Su comunidad está en la zona de Lomas de Zamora (Parroquia Nuestra Señora del Carmen). ${MK.v}</li>
           <li><strong>Congregaciones de la familia carmelitana:</strong> por ejemplo, las Hermanas Carmelitas de la Caridad Vedruna y las Carmelitas Misioneras Teresianas. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré información confiable sobre comunidades de frailes carmelitas ni grupos de la Orden Seglar (OCDS) en Mendoza. Puede que existan y no estén publicados en la web: preguntar en el Carmelo de Luján de Cuyo sería la forma más directa de saberlo.</p>` }
+        <p class="note">${MK.p} No se encontró información confiable sobre comunidades de frailes carmelitas ni grupos de la Orden Seglar (OCDS) en Mendoza. Puede que existan y no estén publicados en la web: preguntar en el Carmelo de Luján de Cuyo sería la forma más directa de saberlo.</p>` }
     ],
     compartir:{
       frases:[
@@ -226,7 +226,7 @@ Object.assign(FICHAS, {
           <li><strong>1223:</strong> el papa Honorio III aprueba la Regla definitiva con una bula. Por eso se la llama “Regla bulada”.</li>
           <li><strong>1226:</strong> Francisco muere en la noche del 3 de octubre, en la Porciúncula, junto a Asís. <strong>En 2026 se cumplen 800 años.</strong></li>
         </ul>
-        <p class="note">Fechas de conocimiento general en las biografías de San Francisco; no las verifiqué hoy con una fuente puntual.</p>` },
+        <p class="note">Fechas de conocimiento general en las biografías de San Francisco; no fueron verificadas con una fuente puntual.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"g", html:`
         <ol class="timeline">
@@ -244,7 +244,7 @@ Object.assign(FICHAS, {
           <li><span class="y">1897</span><div class="ev"><b>Unión</b>León XIII une a los grupos observantes en la Orden de Frailes Menores tal como hoy la conocemos.</div></li>
           <li><span class="y">2015</span><div class="ev"><b>Laudato si’</b>El papa Francisco, que eligió su nombre por el santo de Asís, titula su encíclica sobre el cuidado de la casa común con las palabras del Cántico de las criaturas.</div></li>
         </ol>
-        <p class="note">Fechas de conocimiento general en la historia franciscana; no las verifiqué hoy una por una.</p>` },
+        <p class="note">Fechas de conocimiento general en la historia franciscana; no fueron verificadas una por una.</p>` },
 
       { id:"carisma", titulo:"Carisma principal", estado:"g", html:`
         <p>La Regla empieza diciendo que la vida de los hermanos es <strong>observar el santo Evangelio de nuestro Señor Jesucristo</strong>, viviendo en obediencia, sin nada propio y en castidad. Ese es el [[carisma|carisma]]: tomar el Evangelio al pie de la letra.</p>
@@ -301,7 +301,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Lorenzo de Brindis</b><span class="d">1559 – 1619 · Italia</span><p>Capuchino, predicador y políglota.</p><div class="tags"><span>Doctor</span></div></div>
           <div class="saint"><b>Beato Mamerto Esquiú</b><span class="d">1826 – 1883 · Catamarca</span><p>Fraile franciscano argentino, obispo de Córdoba. Famoso por su sermón sobre la Constitución de 1853. Beatificado en 2021.</p><div class="tags"><span>Argentino</span><span>Beato</span></div></div>
         </div>
-        <p class="note">Fechas y títulos de conocimiento general; no los verifiqué uno por uno hoy.</p>` },
+        <p class="note">Fechas y títulos de conocimiento general; no fueron verificados uno por uno.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -335,7 +335,7 @@ Object.assign(FICHAS, {
           <li><strong>Clarisas</strong> y numerosas congregaciones franciscanas de vida activa en todo el país.</li>
           <li><strong>Fray Luis Beltrán:</strong> fraile franciscano que en Mendoza dirigió la maestranza del Ejército de los Andes, donde se fabricaron armas, uniformes y equipos para el Cruce. ${MK.g}</li>
         </ul>
-        <p class="note">${MK.p} No encontré información confiable sobre monasterios de clarisas, capuchinos ni grupos de JUFRA u OFS en Mendoza. Preguntar en la Basílica de San Francisco es la forma más directa de saberlo.</p>` }
+        <p class="note">${MK.p} No se encontró información confiable sobre monasterios de clarisas, capuchinos ni grupos de JUFRA u OFS en Mendoza. Preguntar en la Basílica de San Francisco es la forma más directa de saberlo.</p>` }
     ],
     compartir:{
       frases:[
@@ -402,7 +402,7 @@ Object.assign(FICHAS, {
           <li><strong>1217:</strong> Domingo dispersa a sus pocos frailes por Europa, hacia París, Bolonia y España. “El trigo amontonado se pudre”, dicen que explicó. ${MK.t}</li>
           <li><strong>6 de agosto de 1221:</strong> muere en Bolonia. Es canonizado en 1234.</li>
         </ul>
-        <p class="note">Fechas de conocimiento general; no las verifiqué hoy con una fuente puntual.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas con una fuente puntual.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"g", html:`
         <ol class="timeline">
@@ -471,7 +471,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>Beato Fra Angélico</b><span class="d">c. 1395 – 1455 · Italia</span><p>Fraile pintor del Renacimiento. Patrono de los artistas.</p><div class="tags"><span>Artista</span></div></div>
           <div class="saint"><b>San Pier Giorgio Frassati</b><span class="d">1901 – 1925 · Italia</span><p>Joven laico dominico de Turín, alpinista, estudiante, servidor de los pobres. Murió a los 24 años. Canonizado en 2025.</p><div class="tags"><span>Joven</span><span>Laico</span></div></div>
         </div>
-        <p class="note">Fechas de conocimiento general; no las verifiqué una por una hoy.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas una por una.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -495,7 +495,7 @@ Object.assign(FICHAS, {
           <h3>Convento Santo Domingo en Soriano y Basílica Nuestra Señora del Rosario</h3>
           <p style="margin-top:8px">Los dominicos están en Mendoza desde fines del siglo XVI. El convento ocupa la manzana entre Beltrán, Salta, Chacabuco y José Federico Moreno, terreno asignado en 1562. La comunidad atiende el Colegio Santo Tomás de Aquino y la basílica, abierta a todos. ${MK.v}</p>
           <p class="addr">Salta 2107, Ciudad de Mendoza</p>
-          <p class="note">Hay dos fechas de llegada: el diario Memo habla de una primera comunidad en 1588 y el Arzobispado de Mendoza indica 1592. Según Memo, viven siete frailes y hay misas de martes a viernes a las 8, todos los días a las 19 y los domingos a las 11 y 19; no encontré la fecha de esa nota, así que conviene confirmar horarios.</p>
+          <p class="note">Hay dos fechas de llegada: el diario Memo habla de una primera comunidad en 1588 y el Arzobispado de Mendoza indica 1592. Según Memo, viven siete frailes y hay misas de martes a viernes a las 8, todos los días a las 19 y los domingos a las 11 y 19; no se encontró la fecha de esa nota, así que conviene confirmar horarios.</p>
         </div>
         <h3 style="font-size:26px;margin-top:24px">En Argentina</h3>
         <ul class="dots">
@@ -634,7 +634,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Ezequiel Moreno</b><span class="d">1848 – 1906 · España, Filipinas y Colombia</span><p>Agustino recoleto, misionero y obispo de Pasto. Canonizado en 1992.</p><div class="tags"><span>Recoleto</span><span>Misionero</span></div></div>
           <div class="saint"><b>Santa Magdalena de Nagasaki</b><span class="d">1611 – 1634 · Japón</span><p>Joven terciaria agustina recoleta, mártir en Japón. Canonizada en 1987.</p><div class="tags"><span>Joven</span><span>Mártir</span></div></div>
         </div>
-        <p class="note">Fechas de conocimiento general; no las verifiqué una por una hoy.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas una por una.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -802,7 +802,7 @@ Object.assign(FICHAS, {
           <h3>Iglesia Nuestra Señora de la Merced</h3>
           <p style="margin-top:8px">Según el Arzobispado de Mendoza, pertenece a los Padres Mercedarios y está en la jurisdicción de la Parroquia Nuestra Señora de Loreto. ${MK.v}</p>
           <p class="addr">Montecaseros 1647, Ciudad de Mendoza</p>
-          <p class="note">En Maipú también hay una iglesia dedicada a Nuestra Señora de la Merced; no confirmé si está a cargo de la orden.</p>
+          <p class="note">En Maipú también hay una iglesia dedicada a Nuestra Señora de la Merced; no está confirmado si está a cargo de la orden.</p>
         </div>
         <div class="place">
           <span class="eyebrow">Tucumán</span>
@@ -922,7 +922,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Simón de Rojas</b><span class="d">1552 – 1624 · España</span><p>Trinitario, confesor de reyes y gran devoto de María. Canonizado en 1988.</p><div class="tags"><span>Mariano</span></div></div>
           <div class="saint"><b>Beata Isabel Canori Mora</b><span class="d">1774 – 1825 · Roma</span><p>Esposa y madre que sufrió la infidelidad de su marido y rezó por su conversión. Laica trinitaria. Beatificada en 1994.</p><div class="tags"><span>Laica</span><span>Madre</span></div></div>
         </div>
-        <p class="note">Fechas y títulos de conocimiento general; no los verifiqué uno por uno hoy.</p>` },
+        <p class="note">Fechas y títulos de conocimiento general; no fueron verificados uno por uno.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -944,7 +944,7 @@ Object.assign(FICHAS, {
           <li><strong>Buenos Aires:</strong> el registro mundial de la Orden lista la Iglesia Santísima Trinidad, en la Ciudad de Buenos Aires. ${MK.v}</li>
           <li><strong>Historia reciente:</strong> los trinitarios estuvieron entre los primeros en impulsar los grupos de oración carismáticos en la Argentina. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré presencia trinitaria en Mendoza ni el detalle de las comunidades actuales en el país.</p>` }
+        <p class="note">${MK.p} No se encontró presencia trinitaria en Mendoza ni el detalle de las comunidades actuales en el país.</p>` }
     ],
     compartir:{
       frases:[
@@ -1066,7 +1066,7 @@ Object.assign(FICHAS, {
 
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`
         <p>El registro mundial de la Orden lista iglesias en Italia y Brasil, y no menciona la Argentina. ${MK.v}</p>
-        <p class="note">${MK.p} No encontré presencia de los Mínimos en la Argentina ni en Mendoza. Puede haber devoción a San Francisco de Paula en algunas parroquias, sobre todo de colectividades italianas, pero no comunidades de la Orden.</p>` }
+        <p class="note">${MK.p} No se encontró presencia de los Mínimos en la Argentina ni en Mendoza. Puede haber devoción a San Francisco de Paula en algunas parroquias, sobre todo de colectividades italianas, pero no comunidades de la Orden.</p>` }
     ],
     compartir:{
       frases:[
@@ -1186,7 +1186,7 @@ Object.assign(FICHAS, {
         <ul class="dots">
           <li><strong>Buenos Aires:</strong> Iglesia Soledad de María Santísima, listada por el registro de la Orden. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré otras comunidades servitas en la Argentina ni presencia en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontraron otras comunidades servitas en la Argentina ni presencia en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -1242,7 +1242,7 @@ Object.assign(FICHAS, {
           <li><strong>1605:</strong> sale la primera expedición misionera a Filipinas. ${MK.v}</li>
           <li><strong>1912:</strong> la Iglesia los reconoce como orden religiosa autónoma. ${MK.v}</li>
         </ul>
-        <p class="note">Suele mencionarse a fray Luis de León entre los que impulsaron la reforma; es un dato de conocimiento general que no verifiqué.</p>` },
+        <p class="note">Suele mencionarse a fray Luis de León entre los que impulsaron la reforma; es un dato de conocimiento general que no fue verificado.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"v", html:`
         <ol class="timeline">
@@ -1280,7 +1280,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Ezequiel Moreno</b><span class="d">1848 – 1906 · España y Colombia</span><p>Recoleto misionero en Filipinas y Colombia, obispo de Pasto. Canonizado en 1992.</p><div class="tags"><span>Misionero</span></div></div>
           <div class="saint"><b>Santa Magdalena de Nagasaki</b><span class="d">† 1634 · Japón</span><p>Terciaria recoleta japonesa, mártir. Canonizada en 1987.</p><div class="tags"><span>Mártir</span><span>Laica</span></div></div>
         </div>
-        <p class="note">Datos de conocimiento general; no los verifiqué en las fuentes de esta ficha.</p>` },
+        <p class="note">Datos de conocimiento general; no fueron verificados en las fuentes de esta ficha.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -1296,7 +1296,7 @@ Object.assign(FICHAS, {
           <li><strong>Ciudades:</strong> Buenos Aires (comunidad de Nuestra Señora de la Consolación), San Andrés, Rosario (comunidad de Nuestra Señora de Luján), Santa Fe (parroquia San José y una escuela primaria) y Mar del Plata. ${MK.v}</li>
           <li><strong>Cafayate (Salta):</strong> el prior general también la visitó en 2025. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré comunidades recoletas en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontraron comunidades recoletas en Mendoza.</p>` }
     ],
     compartir:{
       frases:[

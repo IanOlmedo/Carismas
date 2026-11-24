@@ -112,7 +112,7 @@ Object.assign(FICHAS, {
 
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`
         <p>En Sudamérica, la Orden tiene casas en <strong>Brasil y Perú</strong>, según los datos de 2012 de la fuente consultada. La Argentina no aparece en esa lista. ${MK.v}</p>
-        <p class="note">${MK.p} No encontré ninguna comunidad premonstratense en la Argentina ni en Mendoza. Puede existir alguna presencia pequeña o reciente que no figure en internet, pero no la pude confirmar. Para un joven argentino interesado, el camino sería contactar a las casas de Brasil o Perú.</p>` }
+        <p class="note">${MK.p} No se encontró ninguna comunidad premonstratense en la Argentina ni en Mendoza. Puede existir alguna presencia pequeña o reciente que no figure en internet, pero no fue posible confirmarla. Para un joven argentino interesado, el camino sería contactar a las casas de Brasil o Perú.</p>` }
     ],
     compartir:{
       frases:[
@@ -182,7 +182,7 @@ Object.assign(FICHAS, {
           <li><strong>Rosario:</strong> iglesia Nuestra Señora de Pompeya. ${MK.v}</li>
           <li><strong>Buenos Aires:</strong> iglesia Nuestra Señora del Valle. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré presencia en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontró presencia en Mendoza.</p>` }
     ],
     compartir:{
       frases:[["¡Qué bueno y agradable es que los hermanos vivan unidos!","Salmo 133,1"],["Vivan unánimes en la casa y tengan una sola alma y un solo corazón en Dios.","Regla de San Agustín"]],
@@ -271,10 +271,10 @@ Object.assign(FICHAS, {
       { id:"carisma", titulo:"Carisma principal", estado:"v", html:`<p>La <strong>devoción a la Santa Cruz</strong>, vivida en comunidad, con oración litúrgica y servicio. Históricamente, cuidado de enfermos y hospitales. ${MK.v}</p>` },
       { id:"espiritualidad", titulo:"Espiritualidad", estado:"g", html:`<ul class="dots"><li><strong>La Cruz</strong> como signo de amor y esperanza.</li><li><strong>La regla de San Agustín</strong> y la vida común.</li><li><strong>La hospitalidad</strong>.</li></ul>` },
       { id:"mision", titulo:"Misión y apostolados", estado:"g", html:`<p>Parroquias, retiros, educación y misiones, según el país.</p>` },
-      { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>Hábito blanco con escapulario negro y una cruz roja y blanca sobre el pecho.</p><p class="note">${MK.p} Dato de conocimiento general que no pude verificar.</p>` },
+      { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>Hábito blanco con escapulario negro y una cruz roja y blanca sobre el pecho.</p><p class="note">${MK.p} Dato de conocimiento general que no fue posible verificar.</p>` },
       { id:"santos", titulo:"Santos vinculados", estado:"g", html:`<div class="saints"><div class="saint"><b>Beato Teodoro de Celles</b><span class="d">s. XIII · Bélgica</span><p>Fundador.</p><div class="tags"><span>Fundador</span></div></div></div>` },
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<p>A través de sus casas en el exterior; no hay comunidades en la Argentina.</p>` },
-      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`<p>No encontré presencia en la Argentina. En Sudamérica están en Brasil. ${MK.v}</p>` }
+      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`<p>No se encontró presencia en la Argentina. En Sudamérica están en Brasil. ${MK.v}</p>` }
     ],
     compartir:{
       frases:[["Lejos de mí gloriarme si no es en la cruz de nuestro Señor Jesucristo.","Gálatas 6,14"]],

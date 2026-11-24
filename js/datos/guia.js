@@ -96,7 +96,7 @@ const GUIA = {
 
     { id: "mendoza", titulo: "En Mendoza", estado: "g", html: `
       <div class="place"><p>Para la vida religiosa y consagrada, podés consultar a la <b>Vicaría para la Vida Consagrada</b> del Arzobispado de Mendoza. Para el sacerdocio diocesano, al <b>Seminario Arquidiocesano “Nuestra Señora del Rosario”</b> (ver la ficha del <a href="#sacerdote-diocesano">sacerdote diocesano</a>). Y siempre, a tu parroquia. ${MK.g}</p></div>
-      <p class="note">No encontré en el sitio del <a href="https://arquimendoza.org.ar/" target="_blank" rel="noopener">Arzobispado de Mendoza</a> una oficina de pastoral vocacional con datos de contacto para publicar acá. Lo más seguro es preguntar en tu parroquia o en el Arzobispado. ${MK.p}</p>` },
+      <p class="note">No se encontró en el sitio del <a href="https://arquimendoza.org.ar/" target="_blank" rel="noopener">Arzobispado de Mendoza</a> una oficina de pastoral vocacional con datos de contacto para publicar acá. Lo más seguro es preguntar en tu parroquia o en el Arzobispado. ${MK.p}</p>` },
 
     { id: "encuentro", titulo: "Para un encuentro", estado: "v", html: `
       <h3 class="gd-h3">Preguntas para reflexionar</h3>

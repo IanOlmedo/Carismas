@@ -8,9 +8,12 @@ para preparar charlas y encuentros. La definición del propósito aparece arriba
 
 ## Reglas de contenido (obligatorias)
 
-1. **Veracidad absoluta.** Nunca inventar datos, fechas, cifras, citas ni fuentes. Si no se sabe, escribir "No lo sé" o "No encontré…".
+1. **Veracidad absoluta.** Nunca inventar datos, fechas, cifras, citas ni fuentes. Si no se sabe, decirlo en forma
+   impersonal: "No se encontró…", "No fue posible confirmar…", "Falta confirmar…", "No hay datos sobre…".
+   **Nunca en primera persona** ("no encontré", "no sé", "no verifiqué", "es una impresión mía", "avisame"): el sitio
+   se presenta a sacerdotes y a la pastoral vocacional como proyecto, no como notas personales.
 2. **Cada dato lleva su marca** (ver abajo). Lo que no se pudo verificar en una fuente se marca como tal.
-3. **Distinguir** hechos verificados, conocimiento general, tradición y opinión. Las opiniones propias se aclaran ("es una impresión mía").
+3. **Distinguir** hechos verificados, conocimiento general, tradición y opinión. Las apreciaciones se aclaran ("es una apreciación, no un dato verificado").
 4. **Citas:** solo Biblia, documentos oficiales o frases muy conocidas; si la autoría es dudosa, poner "Atribuida a…".
 5. **Temas delicados** (controversias, abusos, causas judiciales): tono equilibrado y factual, con fuentes; nunca presentar como modelo a alguien condenado.
 6. **Mendoza:** cuando no se encuentra presencia, decirlo y sugerir consultar a la Vicaría para la Vida Consagrada o al Arzobispado.

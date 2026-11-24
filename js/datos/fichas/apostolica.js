@@ -38,7 +38,7 @@ Object.assign(FICHAS, {
           <li><strong>1872:</strong> con Santa María Mazzarello funda las Hijas de María Auxiliadora.</li>
           <li><strong>31 de enero de 1888:</strong> muere en Turín. Es canonizado en 1934.</li>
         </ul>
-        <p class="note">Fechas de conocimiento general en las biografías de Don Bosco; no las verifiqué hoy una por una.</p>` },
+        <p class="note">Fechas de conocimiento general en las biografías de Don Bosco; no fueron verificadas una por una.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"g", html:`
         <ol class="timeline">
@@ -104,7 +104,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Luis Orione</b><span class="d">1872 – 1940 · Italia</span><p>Alumno de Don Bosco, fundó la Pequeña Obra de la Divina Providencia (el Cottolengo Don Orione), muy presente en Argentina.</p><div class="tags"><span>Alumno</span></div></div>
           <div class="saint"><b>Beato Miguel Rúa</b><span class="d">1837 – 1910 · Italia</span><p>Primer sucesor de Don Bosco al frente de los salesianos. Beatificado en 1972.</p><div class="tags"><span>Beato</span></div></div>
         </div>
-        <p class="note">Fechas de conocimiento general; no las verifiqué una por una hoy.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas una por una.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -134,7 +134,7 @@ Object.assign(FICHAS, {
           <li><strong>Solo la Inspectoría Norte</strong> reúne 36 casas, 113 salesianos, 90 unidades educativas y más de 28.000 personas atendidas. ${MK.v}</li>
           <li><strong>Patagonia:</strong> una de las primeras y más grandes misiones salesianas del mundo.</li>
         </ul>
-        <p class="note">${MK.p} No verifiqué qué otras obras salesianas o de salesianas hay en el resto de Mendoza.</p>` }
+        <p class="note">${MK.p} No se verificó qué otras obras salesianas o de salesianas hay en el resto de Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -196,7 +196,7 @@ Object.assign(FICHAS, {
           <li><strong>29 de noviembre de 1633:</strong> Luisa recibe en su casa de París a las primeras jóvenes. Es la fecha de fundación.</li>
           <li><strong>1655:</strong> aprobación de la Compañía por el arzobispo de París; en 1668, aprobación papal.</li>
         </ul>
-        <p class="note">Fechas de conocimiento general; no las verifiqué hoy con una fuente puntual.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas con una fuente puntual.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"g", html:`
         <ol class="timeline">
@@ -208,7 +208,7 @@ Object.assign(FICHAS, {
           <li><span class="y">1830</span><div class="ev"><b>La Medalla Milagrosa</b>La Virgen se aparece a Santa Catalina Labouré, novicia de la Compañía, en la Rue du Bac de París. ${MK.t}</div></li>
           <li><span class="y">s. XIX</span><div class="ev"><b>América</b>Llegan a América y se extienden por hospitales, escuelas y asilos de todo el continente. En 1867 una hermana desde la Argentina fue enviada a fundar en Montevideo, lo que muestra que ya estaban en el país. ${MK.v}</div></li>
         </ol>
-        <p class="note">El dato de 1867 está verificado. No encontré la fecha exacta de llegada a la Argentina. Las demás fechas son de conocimiento general.</p>` },
+        <p class="note">El dato de 1867 está verificado. No se encontró la fecha exacta de llegada a la Argentina. Las demás fechas son de conocimiento general.</p>` },
 
       { id:"carisma", titulo:"Carisma principal", estado:"g", html:`
         <p>El [[carisma|carisma]] es <strong>servir a Cristo en los pobres, corporal y espiritualmente</strong>, con humildad, sencillez y caridad, las tres virtudes vicentinas.</p>
@@ -252,7 +252,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>Beato Federico Ozanam</b><span class="d">1813 – 1853 · Francia</span><p>Estudiante universitario que, a los 20 años, fundó la Sociedad de San Vicente de Paúl, de laicos.</p><div class="tags"><span>Joven</span><span>Laico</span></div></div>
           <div class="saint"><b>Beata Rosalía Rendu</b><span class="d">1786 – 1856 · París</span><p>Hija de la Caridad en el barrio pobre de Mouffetard. Acompañó a Ozanam y sus amigos.</p><div class="tags"><span>Beata</span></div></div>
         </div>
-        <p class="note">Fechas de conocimiento general; no las verifiqué una por una hoy.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas una por una.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -272,7 +272,7 @@ Object.assign(FICHAS, {
 
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`
         <p>Las Hijas de la Caridad estaban en la Argentina por lo menos desde la década de 1860: en 1867 una hermana fue enviada desde la Argentina a fundar en Montevideo. ${MK.v}</p>
-        <p class="note">${MK.p} No encontré información confiable sobre la fecha de llegada, las comunidades actuales en el país ni presencia en Mendoza. Es un dato a completar. Ojo: hay otras congregaciones con nombres parecidos, como las Hermanas de la Caridad de Santa Juana Antida Thouret o las Hijas de María Santísima del Huerto, que son distintas.</p>` }
+        <p class="note">${MK.p} No se encontró información confiable sobre la fecha de llegada, las comunidades actuales en el país ni presencia en Mendoza. Es un dato a completar. Ojo: hay otras congregaciones con nombres parecidos, como las Hermanas de la Caridad de Santa Juana Antida Thouret o las Hijas de María Santísima del Huerto, que son distintas.</p>` }
     ],
     compartir:{
       frases:[
@@ -359,7 +359,7 @@ Object.assign(FICHAS, {
           <div class="box"><h3>Amor al Papa</h3><p>Fidelidad muy fuerte a la Iglesia y al Papa, un rasgo de la familia orionita.</p></div>
           <div class="box"><h3>Puertas abiertas</h3><p>En la puerta de cada Cottolengo no se pregunta de dónde viene una persona, sino qué dolor tiene.</p></div>
         </div>
-        <p class="note">La frase sobre la puerta del Cottolengo es una idea de Don Orione muy citada; no encontré la fuente textual.</p>` },
+        <p class="note">La frase sobre la puerta del Cottolengo es una idea de Don Orione muy citada; no se encontró la fuente textual.</p>` },
 
       { id:"espiritualidad", titulo:"Espiritualidad", estado:"g", html:`
         <ul class="dots">
@@ -530,7 +530,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Juan Grande</b><span class="d">1546 – 1600 · España</span><p>Hermano que murió contagiado cuidando enfermos de peste en Jerez.</p><div class="tags"><span>Peste</span></div></div>
           <div class="saint"><b>Beatos mártires hospitalarios</b><span class="d">† 1936 · España</span><p>Más de setenta hermanos asesinados durante la Guerra Civil española, beatificados en 1992.</p><div class="tags"><span>Mártires</span></div></div>
         </div>
-        <p class="note">Fechas y títulos de conocimiento general; no los verifiqué uno por uno hoy.</p>` },
+        <p class="note">Fechas y títulos de conocimiento general; no fueron verificados uno por uno.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -544,7 +544,7 @@ Object.assign(FICHAS, {
         <ul class="dots">
           <li><strong>Hermanas Hospitalarias del Sagrado Corazón</strong>, de la familia de San Juan de Dios: en la Argentina desde 1971, con el Hogar Nuestra Señora de Belén para adultos mayores (95 camas). ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} El registro mundial de la Orden no lista casas de los Hermanos de San Juan de Dios en la Argentina, y no encontré presencia en Mendoza. La fuente sobre las Hermanas no dice dónde está su hogar.</p>` }
+        <p class="note">${MK.p} El registro mundial de la Orden no lista casas de los Hermanos de San Juan de Dios en la Argentina, y no se encontró presencia en Mendoza. La fuente sobre las Hermanas no dice dónde está su hogar.</p>` }
     ],
     compartir:{
       frases:[
@@ -673,7 +673,7 @@ Object.assign(FICHAS, {
           <li><strong>Córdoba:</strong> convento en Villa del Rosario. ${MK.v}</li>
           <li><strong>Santa Fe:</strong> capilla Inmaculado Corazón de María, en Frontera. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No pude confirmar si hay una casa de las Misioneras de la Caridad en Mendoza.</p>` }
+        <p class="note">${MK.p} No fue posible confirmar si hay una casa de las Misioneras de la Caridad en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -774,7 +774,7 @@ Object.assign(FICHAS, {
           <li><strong>Ejercicios espirituales</strong> según San Ignacio.</li>
           <li><strong>Misiones en Irak, Siria, Egipto, Tierra Santa</strong> y otros lugares de cristianos perseguidos, muy conocidas por su permanencia en zonas de guerra.</li>
         </ul>
-        <p class="note">Datos de conocimiento general; no los verifiqué uno por uno hoy.</p>` },
+        <p class="note">Datos de conocimiento general; no fueron verificados uno por uno.</p>` },
 
       { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`
         <ul class="dots">
@@ -796,12 +796,12 @@ Object.assign(FICHAS, {
           <span class="eyebrow">Mendoza · San Rafael</span>
           <h3>Lugar de origen</h3>
           <p style="margin-top:8px">El Instituto nació en la diócesis de San Rafael en 1984. ${MK.v} En San Rafael funcionó su primer seminario, el Seminario Mayor “María, Madre del Verbo Encarnado”.</p>
-          <p class="note">${MK.p} El nombre del seminario y su situación actual en San Rafael son de conocimiento general; no encontré fuentes recientes sobre la presencia actual del Instituto en la diócesis.</p>
+          <p class="note">${MK.p} El nombre del seminario y su situación actual en San Rafael son de conocimiento general; no se encontraron fuentes recientes sobre la presencia actual del Instituto en la diócesis.</p>
         </div>
         <ul class="dots" style="margin-top:14px">
           <li><strong>Argentina:</strong> además de San Rafael, tiene casas en otras provincias.</li>
         </ul>
-        <p class="note">${MK.p} No verifiqué la lista actual de casas en el país.</p>` }
+        <p class="note">${MK.p} No se verificó la lista actual de casas en el país.</p>` }
     ],
     compartir:{
       frases:[
@@ -923,7 +923,7 @@ Object.assign(FICHAS, {
           <h3>Iglesia de la Santa Cruz</h3>
           <p style="margin-top:8px">Parroquia de la congregación pasionista, listada por el registro mundial de la Orden. Lugar de memoria por el secuestro de diciembre de 1977. ${MK.v}</p>
         </div>
-        <p class="note">${MK.p} No encontré otras casas pasionistas en el país ni presencia en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontraron otras casas pasionistas en el país ni presencia en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -968,7 +968,7 @@ Object.assign(FICHAS, {
     secciones:[
       { id:"nombre", titulo:"Nombre", estado:"g", html:`
         <p>El nombre oficial es <strong>Congregación del Santísimo Redentor</strong> (C.Ss.R.). Sus miembros, sacerdotes y hermanos, son conocidos como redentoristas. Existen también monjas redentoristas contemplativas.</p>
-        <p class="note">Datos de conocimiento general; no pude consultar el registro de la Congregación.</p>` },
+        <p class="note">Datos de conocimiento general; no fue posible consultar el registro de la Congregación.</p>` },
 
       { id:"fundador", titulo:"Fundador y año", estado:"g", html:`
         <p><strong>San Alfonso María de Ligorio</strong> nació en 1696 cerca de Nápoles. A los 16 años era doctor en derecho.</p>
@@ -1040,7 +1040,7 @@ Object.assign(FICHAS, {
         <ul class="dots">
           <li><strong>Rosario:</strong> Iglesia Nuestra Señora del Perpetuo Socorro, atendida por los redentoristas. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No verifiqué la fecha de llegada al país ni otras comunidades, ni encontré presencia en Mendoza.</p>` }
+        <p class="note">${MK.p} No se verificó la fecha de llegada al país ni otras comunidades, ni se encontró presencia en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -1154,7 +1154,7 @@ Object.assign(FICHAS, {
           <li><strong>Santa Fe:</strong> Colegio La Salle Jobson, desde 1904–1905. ${MK.v}</li>
           <li><strong>Distrito Argentina-Paraguay</strong> del Instituto. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré colegios lasallanos en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontraron colegios lasallanos en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -1260,7 +1260,7 @@ Object.assign(FICHAS, {
           <li><strong>Argentina:</strong> desde 1858, con 39 casas. ${MK.v}</li>
           <li><strong>Mendoza:</strong> figura entre las provincias donde están presentes. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré cuál es su obra en Mendoza ni la dirección.</p>` }
+        <p class="note">${MK.p} No hay datos sobre cuál es su obra en Mendoza ni la dirección.</p>` }
     ],
     compartir:{
       frases:[
@@ -1319,7 +1319,7 @@ Object.assign(FICHAS, {
           <li><span class="y">1959</span><div class="ev"><b>Canonización</b>${MK.v}</div></li>
           <li><span class="y">2026</span><div class="ev"><b>Bicentenario</b>La congregación celebra 200 años, y una ciudad argentina fue elegida como sede continental de la celebración.</div></li>
         </ol>
-        <p class="note">El bicentenario en la Argentina se basa en titulares de ACI Prensa que no pude leer completos; no sé qué ciudad fue la sede.</p>` },
+        <p class="note">El bicentenario en la Argentina se basa en titulares de ACI Prensa que no fue posible leer completos; falta confirmar qué ciudad fue la sede.</p>` },
 
       { id:"carisma", titulo:"Carisma principal", estado:"v", html:`
         <p>El carisma es <strong>la educación cristiana de la juventud y el cuidado de los enfermos y ancianos</strong>, con un corazón contemplativo. ${MK.v}</p>
@@ -1359,7 +1359,7 @@ Object.assign(FICHAS, {
           <li><strong>Argentina:</strong> presentes desde el siglo XIX. ${MK.v}</li>
           <li><strong>Bicentenario 2026:</strong> una ciudad argentina fue sede continental.</li>
         </ul>
-        <p class="note">${MK.p} No encontré cuáles son sus casas en el país ni si hay presencia en Mendoza.</p>` }
+        <p class="note">${MK.p} No hay datos sobre cuáles son sus casas en el país ni si hay presencia en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -1471,7 +1471,7 @@ Object.assign(FICHAS, {
           <li><strong>Buenos Aires:</strong> parroquia San Patricio, en Belgrano. ${MK.v}</li>
           <li><strong>Mercedes:</strong> parroquia San Patricio, en la arquidiócesis de Mercedes-Luján. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré presencia palotina en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontró presencia palotina en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -1538,7 +1538,7 @@ Object.assign(FICHAS, {
           <li><span class="y">1945</span><div class="ev"><b>Instituto Leonardo Murialdo</b>El hogar ya se había convertido en un colegio con unos 2.000 alumnos. ${MK.v}</div></li>
           <li><span class="y">1970</span><div class="ev"><b>Canonización</b>Murialdo es declarado santo. ${MK.v}</div></li>
         </ol>
-        <p class="note">El año 1866 para los Artigianelli es de conocimiento general; no lo verifiqué en las fuentes de esta ficha.</p>` },
+        <p class="note">El año 1866 para los Artigianelli es de conocimiento general; no fue verificado en las fuentes de esta ficha.</p>` },
 
       { id:"carisma", titulo:"Carisma principal", estado:"g", html:`
         <p>El carisma es <strong>educar a los chicos y jóvenes pobres, especialmente a los que trabajan</strong>, como un padre. Murialdo quería formar buenos cristianos y buenos trabajadores al mismo tiempo.</p>
@@ -1568,7 +1568,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Juan Bosco</b><span class="d">1815 – 1888 · Turín</span><p>Amigo y compañero de Murialdo en el trabajo con los jóvenes pobres de Turín. Ver la ficha de los <a href="#salesianos">salesianos</a>.</p><div class="tags"><span>Amigo</span></div></div>
           <div class="saint"><b>San José</b><span class="d">Patrono</span><p>Modelo de trabajador y de padre.</p><div class="tags"><span>Patrono</span></div></div>
         </div>
-        <p class="note">No sé si hay otros josefinos beatificados; no lo pude verificar.</p>` },
+        <p class="note">No fue posible verificar si hay otros josefinos beatificados.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -1653,7 +1653,7 @@ Object.assign(FICHAS, {
           <li><span class="y">1904</span><div class="ev"><b>Luján</b>Colegio en Luján. El hermano Agritius funda los colegios de Luján y de Mendoza. ${MK.v}</div></li>
           <li><span class="y">1961</span><div class="ev"><b>Marista Rugby Club</b>El hermano Primo Brunato lo funda en Mendoza. ${MK.v}</div></li>
         </ol>
-        <p class="note">No sé el año exacto de fundación del colegio de Mendoza.</p>` },
+        <p class="note">Falta confirmar el año exacto de fundación del colegio de Mendoza.</p>` },
 
       { id:"carisma", titulo:"Carisma principal", estado:"g", html:`
         <p>El carisma es <strong>dar a conocer a Jesús y hacerlo amar</strong> educando a los chicos y jóvenes, sobre todo a los que menos oportunidades tienen. Champagnat lo decía así: para educar a los chicos, hay que amarlos, y amarlos a todos por igual.</p>
@@ -1683,7 +1683,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Marcelino Champagnat</b><span class="d">1789 – 1840 · Francia</span><p>Fundador. Canonizado en 1999.</p><div class="tags"><span>Fundador</span></div></div>
           <div class="saint"><b>Mártires maristas de España</b><span class="d">1936 – 1939</span><p>Hermanos asesinados durante la Guerra Civil Española, beatificados en varios grupos.</p><div class="tags"><span>Mártires</span></div></div>
         </div>
-        <p class="note">Datos de conocimiento general; no verifiqué cuántos son ni las fechas de cada beatificación.</p>` },
+        <p class="note">Datos de conocimiento general; no se verificó cuántos son ni las fechas de cada beatificación.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -1700,7 +1700,7 @@ Object.assign(FICHAS, {
           <li><strong>Marista Rugby Club:</strong> fundado en 1961 por el hermano Primo Brunato; hoy está en La Carrodilla, Luján de Cuyo. ${MK.v}</li>
           <li><strong>San Rafael:</strong> una nota de 2013 menciona un “Colegio San Rafael de los Hermanos Maristas”. ${MK.p}</li>
         </ul>
-        <p class="note">No sé cuántos colegios maristas hay hoy en Mendoza ni sus nombres exactos.</p>` }
+        <p class="note">Falta confirmar cuántos colegios maristas hay hoy en Mendoza y sus nombres exactos.</p>` }
     ],
     compartir:{
       frases:[
@@ -1759,14 +1759,14 @@ Object.assign(FICHAS, {
           <li><span class="y">1841</span><div class="ev"><b>Expansión</b>Terranova, Nueva Zelanda, Estados Unidos, Argentina y Australia. ${MK.v}</div></li>
           <li><span class="y">≈1856</span><div class="ev"><b>Buenos Aires</b>Con el padre Antonio Fahy construyen una escuela y un hospital para la comunidad irlandesa. ${MK.v}</div></li>
         </ol>
-        <p class="note">${MK.p} El año exacto de llegada a la Argentina no lo pude verificar; 1856 es la fecha que suele mencionarse.</p>` },
+        <p class="note">${MK.p} El año exacto de llegada a la Argentina no fue posible verificarlo; 1856 es la fecha que suele mencionarse.</p>` },
       { id:"carisma", titulo:"Carisma principal", estado:"v", html:`<p>El <strong>servicio a los pobres</strong>, sobre todo a las mujeres, los chicos y las familias necesitadas, con obras de educación, salud y asistencia. ${MK.v}</p>` },
       { id:"espiritualidad", titulo:"Espiritualidad", estado:"g", html:`<ul class="dots"><li><strong>La misericordia</strong> como forma de vida.</li><li><strong>Contemplación y acción</strong> juntas.</li><li><strong>La hospitalidad</strong> irlandesa.</li></ul>` },
       { id:"mision", titulo:"Misión y apostolados", estado:"g", html:`<p>Colegios, hospitales, hogares, trabajo social y defensa de las mujeres.</p>` },
       { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>Tradicionalmente, hábito negro con toca blanca. Hoy muchas visten de civil.</p>` },
       { id:"santos", titulo:"Santos vinculados", estado:"g", html:`<div class="saints"><div class="saint"><b>Venerable Catalina McAuley</b><span class="d">1778 – 1841 · Irlanda</span><p>Fundadora. Declarada venerable en 1990.</p><div class="tags"><span>Fundadora</span></div></div></div><p class="note">El título de venerable es conocimiento general.</p>` },
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<p>Como hermana o como asociado laico de la misericordia.</p>` },
-      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>Trabajaron en Buenos Aires con el padre Fahy, figura central de la comunidad irlandesa. ${MK.v}</p><p class="note">${MK.p} No encontré datos sobre su presencia actual en la Argentina ni en Mendoza. Ojo: hay otras congregaciones con nombres parecidos (por ejemplo, las Hermanas de Nuestra Señora de la Misericordia).</p>` }
+      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>Trabajaron en Buenos Aires con el padre Fahy, figura central de la comunidad irlandesa. ${MK.v}</p><p class="note">${MK.p} No se encontraron datos sobre su presencia actual en la Argentina ni en Mendoza. Ojo: hay otras congregaciones con nombres parecidos (por ejemplo, las Hermanas de Nuestra Señora de la Misericordia).</p>` }
     ],
     compartir:{
       frases:[["Felices los misericordiosos, porque obtendrán misericordia.","Mateo 5,7"],["Los pobres necesitan ayuda hoy, no la semana que viene.","Atribuida a Catalina McAuley"]],
@@ -1806,7 +1806,7 @@ Object.assign(FICHAS, {
       { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>Hábito oscuro con toca; varía según el país.</p>` },
       { id:"santos", titulo:"Santos vinculados", estado:"v", html:`<div class="saints"><div class="saint"><b>Santa María Josefa Sancho de Guerra</b><span class="d">1842 – 1912 · España</span><p>Fundadora. Canonizada el 1 de octubre de 2000. ${MK.v}</p><div class="tags"><span>Fundadora</span></div></div></div>` },
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<p>Como religiosa dedicada a los enfermos, o como voluntario en sus obras.</p>` },
-      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>${MK.p} No encontré datos confiables sobre comunidades de las Siervas de Jesús en la Argentina ni en Mendoza. Puede que estén y no figure en la web.</p>` }
+      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>${MK.p} No se encontraron datos confiables sobre comunidades de las Siervas de Jesús en la Argentina ni en Mendoza. Puede que estén y no figure en la web.</p>` }
     ],
     compartir:{
       frases:[["Ya está todo.","Últimas palabras de Santa María Josefa (1912)"],["Estuve enfermo y me visitaron.","Mateo 25,36"]],

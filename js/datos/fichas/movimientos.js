@@ -38,7 +38,7 @@ Object.assign(FICHAS, {
           <li><strong>1951–1965:</strong> por decisión de la Santa Sede vive apartado del Movimiento, en Milwaukee (Estados Unidos). En 1965 es rehabilitado.</li>
           <li><strong>15 de septiembre de 1968:</strong> muere en Schoenstatt, después de celebrar misa en la iglesia de la Santísima Trinidad.</li>
         </ul>
-        <p class="note">Fechas de conocimiento general en las biografías del P. Kentenich; no las verifiqué hoy una por una. Su causa de beatificación está abierta.</p>` },
+        <p class="note">Fechas de conocimiento general en las biografías del P. Kentenich; no fueron verificadas una por una. Su causa de beatificación está abierta.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"g", html:`
         <ol class="timeline">
@@ -98,7 +98,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>Venerable João Luiz Pozzobon</b><span class="d">1904 – 1985 · Brasil</span><p>Diácono y padre de familia. Fundó la Campaña de la Virgen Peregrina y caminó miles de kilómetros llevando la imagen.</p><div class="tags"><span>Laico</span><span>Virgen Peregrina</span></div></div>
           <div class="saint"><b>Venerable Bárbara Kast</b><span class="d">1950 – 1977 · Alemania</span><p>Joven de Schoenstatt que vivió con alegría su fe hasta morir de cáncer a los 26 años.</p><div class="tags"><span>Joven</span></div></div>
         </div>
-        <p class="note">Títulos y fechas de conocimiento general; no los verifiqué hoy. El estado de cada causa puede haber avanzado.</p>` },
+        <p class="note">Títulos y fechas de conocimiento general; no fueron verificados. El estado de cada causa puede haber avanzado.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -120,7 +120,7 @@ Object.assign(FICHAS, {
           <span class="eyebrow">Mendoza · La Puntilla, Luján de Cuyo</span>
           <h3>Santuario de la Madre Tres Veces Admirable</h3>
           <p style="margin-top:8px">Santuario de Schoenstatt en el decanato de Godoy Cruz de la Arquidiócesis de Mendoza, atendido por los Padres de Schoenstatt. Fue templo jubilar en el Jubileo de la Misericordia de 2016. ${MK.v}</p>
-          <p class="note">No encontré la dirección exacta publicada ni la fecha de bendición del santuario.</p>
+          <p class="note">No se encontró la dirección exacta publicada ni la fecha de bendición del santuario.</p>
         </div>
         <div class="place">
           <span class="eyebrow">Mendoza · Cordillera</span>
@@ -284,7 +284,7 @@ Object.assign(FICHAS, {
           <li><strong>Hay focolares</strong> en las principales ciudades argentinas, según el sitio oficial, que no las nombra. ${MK.v}</li>
           <li><strong>A nivel mundial</strong>, en 2021 el movimiento estaba presidido por Margaret Karram, con el argentino Roberto Almada como copresidente. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No pude confirmar si hay un focolar o una comunidad organizada en Mendoza. La presidencia puede haber cambiado desde 2021.</p>` }
+        <p class="note">${MK.p} No fue posible confirmar si hay un focolar o una comunidad organizada en Mendoza. La presidencia puede haber cambiado desde 2021.</p>` }
     ],
     compartir:{
       frases:[
@@ -336,7 +336,7 @@ Object.assign(FICHAS, {
         <p>Se llama <strong>Renovación Carismática Católica</strong> (RCC). No es una orden ni un movimiento en sentido estricto, sino lo que los papas llamaron una <strong>[[corriente-gracia|corriente de gracia]]</strong>: una experiencia que atraviesa parroquias, comunidades y movimientos. ${MK.v}</p>
         <p>No tiene fundador, ni estatutos, ni compromisos especiales para sus miembros. ${MK.v} Se organiza en grupos de oración, comunidades y equipos de servicio diocesanos, nacionales e internacionales.</p>
         <p>Desde 2019, la Santa Sede unificó sus servicios internacionales en <strong>CHARIS</strong> (Catholic Charismatic Renewal International Service).</p>
-        <p class="note">La creación de CHARIS en 2019 es de conocimiento general; no la verifiqué hoy con un documento oficial.</p>` },
+        <p class="note">La creación de CHARIS en 2019 es de conocimiento general; no fue verificada con un documento oficial.</p>` },
 
       { id:"fundador", titulo:"Origen y año", estado:"v", html:`
         <p>La Renovación no tiene fundador humano. Sus miembros dicen que la “fundó” el Espíritu Santo. ${MK.v}</p>
@@ -401,7 +401,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>Cardenal Raniero Cantalamessa</b><span class="d">nacido en 1934 · Italia</span><p>Capuchino, predicador de la Casa Pontificia durante décadas. Vivió la efusión del Espíritu y la explica con profundidad.</p><div class="tags"><span>Predicador</span></div></div>
           <div class="saint"><b>Santa Isabel de la Trinidad, San Juan de la Cruz, San Serafín de Sarov</b><span class="d">· Distintas épocas</span><p>Santos que los carismáticos leen y citan como maestros de la vida en el Espíritu, aunque vivieron antes de la Renovación.</p><div class="tags"><span>Inspiración</span></div></div>
         </div>
-        <p class="note">Datos de conocimiento general; no los verifiqué uno por uno hoy.</p>` },
+        <p class="note">Datos de conocimiento general; no fueron verificados uno por uno.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <ol class="steps">
@@ -424,7 +424,7 @@ Object.assign(FICHAS, {
           <li><strong>La Conferencia Episcopal Argentina</strong> la reconoció como “corriente de gracia”. ${MK.v}</li>
           <li><strong>En el mundo</strong>, la Renovación Argentina indica más de 100 millones de católicos en 200 países, y otra fuente católica habla de 72 millones. Las cifras varían mucho según quién cuente. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré una lista pública de los grupos de oración de la ciudad de Mendoza. Lo habitual es preguntar en la propia parroquia.</p>` }
+        <p class="note">${MK.p} No se encontró una lista pública de los grupos de oración de la ciudad de Mendoza. Lo habitual es preguntar en la propia parroquia.</p>` }
     ],
     compartir:{
       frases:[
@@ -526,7 +526,7 @@ Object.assign(FICHAS, {
           <li><strong>Misiones populares</strong> en plazas y calles.</li>
           <li><strong>Vocaciones:</strong> el Camino ha dado muchos sacerdotes y religiosas.</li>
         </ul>
-        <p class="note">Las cifras son las últimas que encontré y tienen casi veinte años; hoy probablemente son distintas.</p>` },
+        <p class="note">Las cifras son las últimas disponibles y tienen casi veinte años; hoy probablemente son distintas.</p>` },
 
       { id:"habito", titulo:"Hábito y vestimenta", estado:"v", html:`
         <p><strong>No tienen hábito.</strong> Son personas de todas las edades y estados de vida que viven el itinerario en su parroquia. ${MK.v}</p>` },
@@ -538,7 +538,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>Sierva de Dios Carmen Hernández</b><span class="d">1930 – 2016 · España</span><p>Coiniciadora. Su causa de beatificación fue abierta en Madrid.</p><div class="tags"><span>Iniciadora</span></div></div>
           <div class="saint"><b>P. Mario Pezzi</b><span class="d">Italia</span><p>Sacerdote, miembro del equipo responsable internacional.</p><div class="tags"><span>Equipo internacional</span></div></div>
         </div>
-        <p class="note">La causa de Carmen Hernández es de conocimiento general; no la verifiqué hoy.</p>` },
+        <p class="note">La causa de Carmen Hernández es de conocimiento general; no fue verificada.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <ol class="steps">
@@ -551,7 +551,7 @@ Object.assign(FICHAS, {
         <div class="box" style="margin-top:14px"><h3>Un camino exigente</h3><p>El Camino ha dado muchos frutos de conversión y vocaciones, y la Santa Sede lo aprobó. También ha generado tensiones en algunas parroquias y diócesis, sobre todo cuando se percibió que funcionaba aparte del resto de la comunidad o sin adaptarse a la cultura local. En algunos países los obispos pidieron pausas o correcciones. Conviene conocerlo de cerca y conversar con el párroco antes de empezar. ${MK.v}</p></div>` },
 
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`
-        <p class="note">${MK.p} No encontré fuentes confiables sobre la llegada del Camino a la Argentina, sus comunidades actuales ni su presencia en Mendoza. Encontré un video testimonial de una familia en misión del Camino en una villa de la Argentina, pero no pude verificar dónde ni cuándo. Es un dato a completar: la forma más directa es preguntar en el Arzobispado o en las parroquias.</p>` }
+        <p class="note">${MK.p} No se encontraron fuentes confiables sobre la llegada del Camino a la Argentina, sus comunidades actuales ni su presencia en Mendoza. Hay un video testimonial de una familia en misión del Camino en una villa de la Argentina, pero no fue posible verificar dónde ni cuándo. Es un dato a completar: la forma más directa es preguntar en el Arzobispado o en las parroquias.</p>` }
     ],
     compartir:{
       frases:[
@@ -681,7 +681,7 @@ Object.assign(FICHAS, {
           <li><strong>Sitio oficial argentino:</strong> ar.clonline.org, con una sección sobre su historia en el país.</li>
           <li><strong>Investigación:</strong> hay estudios académicos argentinos sobre la llegada de CL al país. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No pude leer el contenido de la historia de CL en Argentina del sitio oficial ni encontré confirmación de una comunidad en Mendoza. Es un dato a completar.</p>` }
+        <p class="note">${MK.p} No fue posible leer el contenido de la historia de CL en Argentina del sitio oficial ni se encontró confirmación de una comunidad en Mendoza. Es un dato a completar.</p>` }
     ],
     compartir:{
       frases:[
@@ -792,7 +792,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>Beato Alberto Marvelli</b><span class="d">1918 – 1946 · Italia</span><p>Ingeniero, joven de Acción Católica, comprometido con los pobres en la posguerra. Murió a los 28 años. Beatificado en 2004.</p><div class="tags"><span>Joven</span></div></div>
           <div class="saint"><b>Venerable Enrique Shaw</b><span class="d">1921 – 1962 · Argentina</span><p>Empresario argentino, esposo y padre de nueve hijos, militante de la Acción Católica y fundador de la Asociación Cristiana de Dirigentes de Empresa.</p><div class="tags"><span>Argentino</span><span>Empresario</span></div></div>
         </div>
-        <p class="note">Salvo Armida Barelli, los datos son de conocimiento general; no los verifiqué hoy. El estado de la causa de Enrique Shaw puede haber avanzado.</p>` },
+        <p class="note">Salvo Armida Barelli, los datos son de conocimiento general; no fueron verificados. El estado de la causa de Enrique Shaw puede haber avanzado.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"v", html:`
         <p>Se forma parte integrándose a un grupo de la parroquia. Los sectores son: ${MK.v}</p>
@@ -816,7 +816,7 @@ Object.assign(FICHAS, {
           <li><strong>Autoridades nacionales</strong> renovadas para el período que llega hasta 2028. ${MK.v}</li>
           <li><strong>Sitio oficial:</strong> accioncatolica.org.ar.</li>
         </ul>
-        <p class="note">${MK.p} Como la ACA se organiza por diócesis, lo esperable es que exista en la Arquidiócesis de Mendoza, pero no encontré información pública actual sobre sus grupos o su consejo diocesano. Lo más directo es preguntar en tu parroquia o en el Arzobispado.</p>` }
+        <p class="note">${MK.p} Como la ACA se organiza por diócesis, lo esperable es que exista en la Arquidiócesis de Mendoza, pero no se encontró información pública actual sobre sus grupos o su consejo diocesano. Lo más directo es preguntar en tu parroquia o en el Arzobispado.</p>` }
     ],
     compartir:{
       frases:[
@@ -902,7 +902,7 @@ Object.assign(FICHAS, {
           <li><strong>Sorpresa:</strong> se acostumbra no contar los detalles del retiro a quienes todavía no lo hicieron, para que cada uno lo viva sin expectativas.</li>
           <li><strong>Servicio:</strong> quien vivió el retiro se ofrece para servir en los siguientes.</li>
         </ul>
-        <p class="note">La costumbre de mantener la sorpresa es ampliamente conocida, pero no la encontré en las fuentes que pude leer.</p>` },
+        <p class="note">La costumbre de mantener la sorpresa es ampliamente conocida, pero no aparece en las fuentes consultadas.</p>` },
 
       { id:"mision", titulo:"Misión y apostolados", estado:"g", html:`
         <ul class="dots">
@@ -937,7 +937,7 @@ Object.assign(FICHAS, {
           <li><strong>Argentina:</strong> desde 2006, comenzando en Buenos Aires. ${MK.v}</li>
           <li><strong>San Juan:</strong> desde 2008, con unas 5.000 personas en alrededor de diez parroquias según datos de 2019, y la meta de llegar a las 52 parroquias de la provincia. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré información publicada sobre parroquias de Mendoza que organicen retiros de Emaús. Por su crecimiento en Cuyo, es probable que existan; conviene preguntar en las parroquias.</p>` }
+        <p class="note">${MK.p} No se encontró información publicada sobre parroquias de Mendoza que organicen retiros de Emaús. Por su crecimiento en Cuyo, es probable que existan; conviene preguntar en las parroquias.</p>` }
     ],
     compartir:{
       frases:[
@@ -1060,7 +1060,7 @@ Object.assign(FICHAS, {
           <li><strong>Mendoza:</strong> llegaron a la diócesis de Mendoza pocos años después; antes de 1968, San Juan participaba con cinco cupos en los cursillos de Mendoza. ${MK.v}</li>
           <li><strong>San Juan:</strong> movimiento propio desde 1968; celebró sus 50 años en 2018. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré datos actuales sobre los Cursillos en la Arquidiócesis de Mendoza (dónde se hacen, contactos).</p>` }
+        <p class="note">${MK.p} No se encontraron datos actuales sobre los Cursillos en la Arquidiócesis de Mendoza (dónde se hacen, contactos).</p>` }
     ],
     compartir:{
       frases:[
@@ -1185,7 +1185,7 @@ Object.assign(FICHAS, {
           <li><strong>Argentina</strong> está entre los cinco países con más legionarios del mundo, con entre 250.000 y 500.000 miembros, junto con Corea del Sur, Filipinas, Brasil y la República Democrática del Congo. ${MK.v}</li>
           <li><strong>Alfie Lambe</strong>, el gran enviado a Sudamérica, murió en Buenos Aires y su causa la lleva la Arquidiócesis de Buenos Aires. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré datos publicados sobre la Legión en Mendoza (curias, praesidia). Por su difusión en el país, es muy probable que haya grupos en parroquias mendocinas; conviene preguntar en la parroquia.</p>` }
+        <p class="note">${MK.p} No se encontraron datos publicados sobre la Legión en Mendoza (curias, praesidia). Por su difusión en el país, es muy probable que haya grupos en parroquias mendocinas; conviene preguntar en la parroquia.</p>` }
     ],
     compartir:{
       frases:[
@@ -1234,7 +1234,7 @@ Object.assign(FICHAS, {
       { id:"nombre", titulo:"Nombre", estado:"g", html:`
         <p>Se llama <strong>Comunidad de Sant’Egidio</strong> por la pequeña iglesia de San Egidio, en el barrio romano del Trastevere, que se convirtió en su sede en 1973. Es una [[movimiento|asociación de laicos]], reconocida por la Santa Sede.</p>
         <p>Sus miembros no hacen votos ni dejan su vida: estudian o trabajan, y dedican tiempo libre a la oración comunitaria y a la amistad con los pobres.</p>
-        <p class="note">Datos de conocimiento general; no los verifiqué hoy.</p>` },
+        <p class="note">Datos de conocimiento general; no fueron verificados.</p>` },
 
       { id:"fundador", titulo:"Fundador y año", estado:"g", html:`
         <p><strong>Andrea Riccardi</strong> nació en Roma en 1950. En 1968, con 18 años, reunió a compañeros del liceo Virgilio para leer el Evangelio y ponerlo en práctica. Empezaron yendo a las periferias de Roma a dar apoyo escolar a chicos pobres.</p>
@@ -1293,7 +1293,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>Floribert Bwana Chui</b><span class="d">1981 – 2007 · Congo</span><p>Joven de la Comunidad, funcionario de aduanas, asesinado por negarse a dejar pasar alimentos en mal estado que iban a la población. Beatificado en 2025.</p><div class="tags"><span>Joven</span><span>Mártir</span></div></div>
           <div class="saint"><b>William Quijano</b><span class="d">1986 – 2009 · El Salvador</span><p>Joven de la Comunidad asesinado por las pandillas por su trabajo en la Escuela de la Paz.</p><div class="tags"><span>Joven</span></div></div>
         </div>
-        <p class="note">Datos de conocimiento general; no los verifiqué hoy. Conviene confirmarlos antes de usarlos en público.</p>` },
+        <p class="note">Datos de conocimiento general; no fueron verificados. Conviene confirmarlos antes de usarlos en público.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <ol class="steps">
@@ -1309,7 +1309,7 @@ Object.assign(FICHAS, {
           <li><strong>Provincia de Buenos Aires:</strong> Coronel Pringles. ${MK.v}</li>
           <li><strong>Actividades:</strong> Escuelas de la Paz, Navidad con los pobres (con conciertos solidarios como uno de la Misa Criolla), misas por la paz. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré presencia de Sant’Egidio en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontró presencia de Sant’Egidio en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -1426,14 +1426,14 @@ Object.assign(FICHAS, {
           <li><div><strong>Incorporación temporal</strong> y luego definitiva, con un compromiso contractual con la prelatura.</div></li>
           <li><div><strong>O colaborar como cooperador</strong>, sin ser miembro.</div></li>
         </ol>
-        <p class="note">Las edades y etapas son de conocimiento general; no las verifiqué con los estatutos.</p>` },
+        <p class="note">Las edades y etapas son de conocimiento general; no fueron verificadas con los estatutos.</p>` },
 
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`
         <div class="place">
           <span class="eyebrow">Mendoza</span>
           <h3>Desde 1982</h3>
           <p style="margin-top:8px">El Opus Dei comenzó su labor estable en Mendoza en 1982. ${MK.v}</p>
-          <p class="note">No encontré publicadas las direcciones de sus centros en Mendoza.</p>
+          <p class="note">No se encontraron publicadas las direcciones de sus centros en Mendoza.</p>
         </div>
         <ul class="dots" style="margin-top:14px">
           <li><strong>Argentina:</strong> desde 1950, empezando en Rosario. Luego La Plata (1980), Tucumán (1981), Mendoza (1982), Santa Fe (1986), Mar del Plata (1990), Salta y Posadas (1995), San Juan (2003), entre otras. ${MK.v}</li>
@@ -1490,7 +1490,7 @@ Object.assign(FICHAS, {
     secciones:[
       { id:"nombre", titulo:"Nombre", estado:"p", html:`
         <p>Se llama <strong>Hakuna</strong>. Sus miembros se llaman entre sí, con humor, <strong>“pringados”</strong>. ${MK.v}</p>
-        <p class="note">${MK.p} Un artículo de El Español dice que el nombre se inspira en el “¡hagan lío!” que Francisco dijo a los jóvenes en Río. No lo pude confirmar en otra fuente.</p>` },
+        <p class="note">${MK.p} Un artículo de El Español dice que el nombre se inspira en el “¡hagan lío!” que Francisco dijo a los jóvenes en Río. No fue posible confirmarlo en otra fuente.</p>` },
 
       { id:"fundador", titulo:"Origen y año", estado:"v", html:`
         <p><strong>José Pedro Manglano</strong>, conocido como <strong>Don Josepe</strong>, es un sacerdote español, teólogo, escritor y ex profesor de antropología. ${MK.v}</p>
@@ -1517,7 +1517,7 @@ Object.assign(FICHAS, {
           <div class="box"><h3>Servicio</h3><p>Voluntariados, a los que llaman “compartiriados”.</p></div>
           <div class="box"><h3>Amistad</h3><p>Escapadas, encuentros y viajes en grupo.</p></div>
         </div>
-        <p class="note">Las actividades salen de las páginas de Hakuna; su descripción como “carisma” es mía.</p>` },
+        <p class="note">Las actividades salen de las páginas de Hakuna; su descripción como “carisma” es una síntesis de esta ficha.</p>` },
 
       { id:"espiritualidad", titulo:"Espiritualidad", estado:"g", html:`
         <ul class="dots">
@@ -1531,7 +1531,7 @@ Object.assign(FICHAS, {
 
       { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>No tienen hábito: son jóvenes laicos con ropa común.</p>` },
 
-      { id:"santos", titulo:"Santos vinculados", estado:"g", html:`<p>Es un movimiento muy reciente y no tiene santos propios. No encontré un patrono oficial.</p>` },
+      { id:"santos", titulo:"Santos vinculados", estado:"g", html:`<p>Es un movimiento muy reciente y no tiene santos propios. No se encontró un patrono oficial.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -1540,8 +1540,8 @@ Object.assign(FICHAS, {
         </div>` },
 
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`
-        <p>${MK.p} No encontré información confiable sobre grupos de Hakuna en la Argentina ni en Mendoza. Sus páginas mencionan actividades en España, Panamá, Ecuador, Colombia, Filipinas y Burundi.</p>
-        <p class="note">Sus canciones sí se usan en muchos grupos juveniles argentinos, pero eso es una impresión mía, no un dato verificado.</p>` }
+        <p>${MK.p} No se encontró información confiable sobre grupos de Hakuna en la Argentina ni en Mendoza. Sus páginas mencionan actividades en España, Panamá, Ecuador, Colombia, Filipinas y Burundi.</p>
+        <p class="note">Sus canciones sí se usan en muchos grupos juveniles argentinos, pero es una apreciación, no un dato verificado.</p>` }
     ],
     compartir:{
       frases:[
@@ -1592,7 +1592,7 @@ Object.assign(FICHAS, {
           <li><strong>1960:</strong> llega a Centroamérica. ${MK.v}</li>
           <li><strong>1966:</strong> se funda en Montevideo el Instituto de Formación Familiar (CIEF). ${MK.v}</li>
         </ul>
-        <p class="note">No sé con precisión la fecha ni el lugar exacto de la primera fundación. Es de conocimiento general que el MFC se inspiró en el Christian Family Movement de Estados Unidos; no lo verifiqué.</p>` },
+        <p class="note">Falta confirmar la fecha y el lugar exacto de la primera fundación. Es de conocimiento general que el MFC se inspiró en el Christian Family Movement de Estados Unidos; no fue verificado.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"v", html:`
         <ol class="timeline">
@@ -1633,7 +1633,7 @@ Object.assign(FICHAS, {
 
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`
         <p>El fundador era argentino y el movimiento tiene una larga historia en la región: Diario de Cuyo (San Juan) le dedicó una nota en 2014, cuando cumplía 60 años de trayectoria. ${MK.v}</p>
-        <p class="note">${MK.p} No encontré datos publicados sobre equipos del MFC en Mendoza. Conviene preguntar en la Pastoral Familiar del Arzobispado.</p>` }
+        <p class="note">${MK.p} No se encontraron datos publicados sobre equipos del MFC en Mendoza. Conviene preguntar en la Pastoral Familiar del Arzobispado.</p>` }
     ],
     compartir:{
       frases:[
@@ -1673,7 +1673,7 @@ Object.assign(FICHAS, {
     ],
     secciones:[
       { id:"nombre", titulo:"Nombre", estado:"v", html:`<p><strong>Encuentro Matrimonial</strong> (en el mundo, Encuentro Matrimonial Mundial). ${MK.v}</p>` },
-      { id:"fundador", titulo:"Origen y año", estado:"g", html:`<p>Lo inició en España el sacerdote <strong>Gabriel Calvo</strong> a comienzos de la década de 1960, y desde Estados Unidos se extendió al mundo.</p><p class="note">${MK.p} Dato de conocimiento general; no lo verifiqué en una fuente.</p>` },
+      { id:"fundador", titulo:"Origen y año", estado:"g", html:`<p>Lo inició en España el sacerdote <strong>Gabriel Calvo</strong> a comienzos de la década de 1960, y desde Estados Unidos se extendió al mundo.</p><p class="note">${MK.p} Dato de conocimiento general; no fue verificado en una fuente.</p>` },
       { id:"historia", titulo:"Historia y origen", estado:"g", html:`<p>Del primer fin de semana en España pasó a América y hoy está en muchos países. En la Argentina tiene organización propia.</p>` },
       { id:"carisma", titulo:"Carisma principal", estado:"v", html:`<p>Ayudar a los matrimonios a <strong>profundizar su relación</strong> con un camino de diálogo. ${MK.v}</p>` },
       { id:"espiritualidad", titulo:"Espiritualidad", estado:"g", html:`<ul class="dots"><li><strong>El sacramento del matrimonio</strong> como camino de santidad.</li><li><strong>El diálogo</strong> sincero de la pareja.</li></ul>` },
@@ -1681,7 +1681,7 @@ Object.assign(FICHAS, {
       { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>No tienen hábito: son matrimonios laicos.</p>` },
       { id:"santos", titulo:"Santos vinculados", estado:"g", html:`<p>No tienen santos propios. Los santos Luis y Celia Martin son un buen ejemplo de matrimonio santo.</p>` },
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<p>Anotándose en un fin de semana a través de la organización argentina (sitio oficial: ematrimonial.org.ar).</p>` },
-      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>Tiene organización en la Argentina. ${MK.v}</p><p class="note">${MK.p} No encontré datos sobre fines de semana en Mendoza.</p>` }
+      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>Tiene organización en la Argentina. ${MK.v}</p><p class="note">${MK.p} No se encontraron datos sobre fines de semana en Mendoza.</p>` }
     ],
     compartir:{
       frases:[["El amor es paciente, es servicial; el amor no es envidioso.","1 Corintios 13,4"]],
@@ -1717,7 +1717,7 @@ Object.assign(FICHAS, {
       { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>No tienen hábito: son matrimonios laicos.</p>` },
       { id:"santos", titulo:"Santos vinculados", estado:"g", html:`<div class="saints"><div class="saint"><b>Siervo de Dios Henri Caffarel</b><span class="d">1903 – 1996 · Francia</span><p>Iniciador. Su causa de beatificación está abierta.</p><div class="tags"><span>Fundador</span></div></div></div><p class="note">Conocimiento general.</p>` },
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<p>Para matrimonios casados por la Iglesia, a través de un equipo existente o del sector local.</p>` },
-      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>Trabajan en la Argentina. ${MK.v}</p><p class="note">${MK.p} No encontré cuántos equipos hay ni si hay en Mendoza.</p>` }
+      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>Trabajan en la Argentina. ${MK.v}</p><p class="note">${MK.p} No hay datos sobre cuántos equipos hay ni si hay en Mendoza.</p>` }
     ],
     compartir:{
       frases:[["Donde dos o tres se reúnen en mi nombre, allí estoy yo en medio de ellos.","Mateo 18,20"]],

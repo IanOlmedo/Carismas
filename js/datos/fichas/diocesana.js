@@ -233,7 +233,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Lorenzo</b><span class="d">† 258 · Roma</span><p>Diácono de Roma, encargado de los bienes y de los pobres. Murió mártir.</p><div class="tags"><span>Mártir</span></div></div>
           <div class="saint"><b>San Efrén</b><span class="d">s. IV · Siria</span><p>Diácono, poeta y doctor de la Iglesia. Escribió himnos que se cantan hasta hoy en Oriente.</p><div class="tags"><span>Doctor</span></div></div>
         </div>
-        <p class="note">Datos de conocimiento general. San Francisco de Asís también suele ser recordado como diácono. No encontré todavía santos canonizados que hayan sido diáconos permanentes casados en la época moderna.</p>` },
+        <p class="note">Datos de conocimiento general. San Francisco de Asís también suele ser recordado como diácono. Todavía no se encontraron santos canonizados que hayan sido diáconos permanentes casados en la época moderna.</p>` },
 
       { id:"formar-parte", titulo:"Cómo es el camino", estado:"v", html:`
         <ol class="steps">
@@ -388,9 +388,9 @@ Object.assign(FICHAS, {
       { id:"presencia", titulo:"En Argentina y Mendoza", estado:"v", html:`
         <div class="place"><b>Arquidiócesis de Mendoza</b>
           <p>La página de Vida Consagrada del Arzobispado (versión anterior del sitio) lista <strong>11 vírgenes consagradas</strong>, consagradas entre <strong>1976</strong> y <strong>2019</strong>. ${MK.v}</p>
-          <p>No encontré si hubo consagraciones después de 2019 ni cuántas son hoy. ${MK.p}</p>
+          <p>No hay datos sobre si hubo consagraciones después de 2019 ni cuántas son hoy. ${MK.p}</p>
         </div>
-        <p>Una entrevista publicada en 2024 por un sitio chileno del Ordo virginum menciona a una virgen consagrada de la Diócesis de San Rafael, en el sur de Mendoza. No lo pude confirmar en una fuente de esa diócesis. ${MK.p}</p>
+        <p>Una entrevista publicada en 2024 por un sitio chileno del Ordo virginum menciona a una virgen consagrada de la Diócesis de San Rafael, en el sur de Mendoza. No fue posible confirmarlo en una fuente de esa diócesis. ${MK.p}</p>
         <p class="note">Para conocer a alguna o empezar un discernimiento, lo indicado es consultar en la Vicaría para la Vida Consagrada o en el Arzobispado de Mendoza.</p>` }
     ],
     compartir:{
@@ -501,12 +501,12 @@ Object.assign(FICHAS, {
           <li><div><strong>Redacción del proyecto de vida</strong> (<em>ratio vivendi</em>), que expresa “de modo sobrio y esencial” los principios espirituales y normativos de su vocación. ${MK.v}</div></li>
           <li><div><strong>Profesión pública</strong> de los consejos evangélicos en manos del obispo. ${MK.v}</div></li>
         </ol>
-        <p class="note">${MK.p} No encontré normas de la Conferencia Episcopal Argentina sobre edades o duración de la formación. Cada obispo puede fijarlas.</p>
+        <p class="note">${MK.p} No se encontraron normas de la Conferencia Episcopal Argentina sobre edades o duración de la formación. Cada obispo puede fijarlas.</p>
         <p class="note">Ojo: vivir solo y rezar mucho no alcanza para ser ermitaño del canon 603. Hace falta el reconocimiento formal del obispo.</p>` },
 
       { id:"presencia", titulo:"En Argentina y Mendoza", estado:"p", html:`
-        <p class="note">${MK.p} No encontré información pública sobre ermitaños diocesanos reconocidos por el canon 603 en la Arquidiócesis de Mendoza ni en la Diócesis de San Rafael. Por la naturaleza escondida de esta vocación, es posible que existan y no estén publicados.</p>
-        <p>La traducción castellana de las orientaciones vaticanas <em>Ponam in deserto viam</em> que consulté fue hecha en la Argentina, en una abadía benedictina de Córdoba, y publicada en Cuadernos Monásticos en 2023. ${MK.v}</p>
+        <p class="note">${MK.p} No se encontró información pública sobre ermitaños diocesanos reconocidos por el canon 603 en la Arquidiócesis de Mendoza ni en la Diócesis de San Rafael. Por la naturaleza escondida de esta vocación, es posible que existan y no estén publicados.</p>
+        <p>La traducción castellana de las orientaciones vaticanas <em>Ponam in deserto viam</em> consultada fue hecha en la Argentina, en una abadía benedictina de Córdoba, y publicada en Cuadernos Monásticos en 2023. ${MK.v}</p>
         <p class="note">Para saber si hay ermitaños diocesanos en Mendoza, lo indicado es consultar en la Vicaría para la Vida Consagrada o en el Arzobispado.</p>` }
     ],
     compartir:{
@@ -632,7 +632,7 @@ Object.assign(FICHAS, {
         <p>La preparación al matrimonio se hace en las parroquias de todo el país. ${MK.g}</p>
         <div class="place"><b>Arquidiócesis de Mendoza</b>
           <p>La arquidiócesis tiene una <strong>Pastoral Familiar</strong>, que el arzobispo menciona entre los espacios arquidiocesanos en su carta de 2024. ${MK.v}</p>
-          <p>No encontré el calendario ni la modalidad de los cursos de preparación a nivel diocesano. ${MK.p}</p>
+          <p>No se encontró el calendario ni la modalidad de los cursos de preparación a nivel diocesano. ${MK.p}</p>
         </div>
         <p class="note">Para casarse por Iglesia, el primer paso es acercarse a la parroquia de uno de los novios, con tiempo (varios meses antes).</p>` }
     ],
@@ -691,7 +691,7 @@ Object.assign(FICHAS, {
       { id:"fundador", titulo:"Origen en la Iglesia", estado:"v", html:`
         <p>El Catecismo dice que <strong>desde los tiempos apostólicos</strong> hubo vírgenes y viudas llamadas a consagrarse a Dios por completo (Catecismo 922). ${MK.v}</p>
         <p>San Juan Pablo II escribió que “hoy vuelve a practicarse también la consagración de las viudas, que se remonta a los tiempos apostólicos (cf. 1 Tim 5,5.9-10; 1 Co 7,8)”: mediante el voto de castidad perpetua, “consagran su condición para dedicarse a la oración y al servicio de la Iglesia” (Vita consecrata 7). ${MK.v}</p>
-        <p class="note">No encontré un rito universal publicado por la Santa Sede, como el que existe para las vírgenes. ${MK.g} El arzobispo de Mendoza fundamenta su decisión en el canon 605, que pide a los obispos discernir los nuevos dones de vida consagrada y darles estatutos. ${MK.v}</p>` },
+        <p class="note">No se encontró un rito universal publicado por la Santa Sede, como el que existe para las vírgenes. ${MK.g} El arzobispo de Mendoza fundamenta su decisión en el canon 605, que pide a los obispos discernir los nuevos dones de vida consagrada y darles estatutos. ${MK.v}</p>` },
 
       { id:"historia", titulo:"Historia", estado:"v", html:`
         <ol class="timeline">
@@ -734,7 +734,7 @@ Object.assign(FICHAS, {
       { id:"habito", titulo:"Vestimenta y signos", estado:"p", html:`
         <p><strong>No tiene hábito.</strong> Sigue vistiendo como siempre. ${MK.g}</p>
         <p>La consagración se celebra con un <strong>rito litúrgico</strong> presidido por el obispo; el Arzobispado de Mendoza lo llama “Rito litúrgico de la Bendición”. ${MK.v}</p>
-        <p class="note">${MK.p} No encontré si en Mendoza el rito incluye la entrega de algún signo, como un anillo o un velo. Conviene consultarlo con el delegado arzobispal.</p>` },
+        <p class="note">${MK.p} No está confirmado si en Mendoza el rito incluye la entrega de algún signo, como un anillo o un velo. Conviene consultarlo con el delegado arzobispal.</p>` },
 
       { id:"santos", titulo:"Santos y testigos", estado:"g", html:`
         <div class="saints">
@@ -760,9 +760,9 @@ Object.assign(FICHAS, {
           <p>El arzobispo instituyó el <strong>Orden de las viudas consagradas</strong> con una carta pastoral del <strong>29 de junio de 2024</strong>, en el marco de los 90 años de la diócesis. ${MK.v}</p>
           <p>Nombró un <strong>delegado episcopal</strong>, con la tarea de armar un equipo para el discernimiento y la formación, y de preparar un estatuto y un reglamento. ${MK.v}</p>
           <p>El Arzobispado tiene una página con el perfil espiritual, los requisitos y un contacto. ${MK.v}</p>
-          <p>No encontré cuántas viudas fueron consagradas desde entonces. ${MK.p}</p>
+          <p>No hay datos sobre cuántas viudas fueron consagradas desde entonces. ${MK.p}</p>
         </div>
-        <p>En otras diócesis argentinas no encontré información. ${MK.p}</p>` }
+        <p>En otras diócesis argentinas no se encontró información. ${MK.p}</p>` }
     ],
     compartir:{
       frases:[

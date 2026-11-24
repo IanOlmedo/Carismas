@@ -46,7 +46,7 @@ Object.assign(FICHAS, {
           <li><span class="y">1952</span><div class="ev"><b>Muere Armida Barelli</b>El 15 de agosto. ${MK.v}</div></li>
           <li><span class="y">2022</span><div class="ev"><b>Beatificación</b>Armida Barelli es beatificada en Milán. ${MK.v}</div></li>
         </ol>
-        <p class="note">A comienzos del siglo XXI el instituto tenía más de 3.000 miembros en 20 países, según la enciclopedia consultada. No encontré una cifra más reciente.</p>` },
+        <p class="note">A comienzos del siglo XXI el instituto tenía más de 3.000 miembros en 20 países, según la enciclopedia consultada. No se encontró una cifra más reciente.</p>` },
 
       { id:"carisma", titulo:"Carisma principal", estado:"v", html:`
         <p>El [[carisma|carisma]] es <strong>consagrarse a Dios para que Cristo reine en la sociedad</strong>, desde adentro de ella: como levadura en la masa. ${MK.v}</p>
@@ -96,12 +96,12 @@ Object.assign(FICHAS, {
           <li><div><strong>Consagración temporal</strong>, renovada por algunos años.</div></li>
           <li><div><strong>Consagración definitiva.</strong></div></li>
         </ol>
-        <p class="note">${MK.p} Las etapas son las habituales en los institutos seculares; no encontré su duración en las fuentes del instituto.</p>
+        <p class="note">${MK.p} Las etapas son las habituales en los institutos seculares; no se encontró su duración en las fuentes del instituto.</p>
         <div class="box" style="margin-top:14px"><h3>¿Por qué esta ficha importa?</h3><p>Muchos jóvenes creen que consagrarse a Dios significa necesariamente un convento. Los institutos seculares muestran otra posibilidad: una entrega total, en medio de la vida de todos los días.</p></div>` },
 
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`
         <p>El instituto está presente en Italia, el resto de Europa, América y África. ${MK.v}</p>
-        <p class="note">${MK.p} No encontré confirmación de comunidades o miembros en la Argentina ni en Mendoza. Por la naturaleza discreta de los institutos seculares, es posible que existan y no estén publicados. Para saber qué institutos seculares hay en Mendoza, lo más directo es consultar en la Vicaría para la Vida Consagrada del Arzobispado.</p>` }
+        <p class="note">${MK.p} No se encontró confirmación de comunidades o miembros en la Argentina ni en Mendoza. Por la naturaleza discreta de los institutos seculares, es posible que existan y no estén publicados. Para saber qué institutos seculares hay en Mendoza, lo más directo es consultar en la Vicaría para la Vida Consagrada del Arzobispado.</p>` }
     ],
     compartir:{
       frases:[
@@ -155,7 +155,7 @@ Object.assign(FICHAS, {
       { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>No usan hábito: visten como cualquier mujer de su entorno.</p>` },
       { id:"santos", titulo:"Santos vinculados", estado:"g", html:`<div class="saints"><div class="saint"><b>Beato Felipe Rinaldi</b><span class="d">1856 – 1931 · Italia</span><p>Fundador.</p><div class="tags"><span>Fundador</span></div></div><div class="saint"><b>San Juan Bosco</b><span class="d">1815 – 1888</span><p>Padre espiritual. Ver <a href="#salesianos">salesianos</a>.</p><div class="tags"><span>Padre</span></div></div></div>` },
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<p>Para mujeres que se sienten llamadas a consagrarse sin dejar su trabajo ni su vida laical. Se puede preguntar en cualquier obra salesiana.</p>` },
-      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>${MK.p} No encontré datos publicados sobre las VDB en la Argentina. Por la fuerte presencia salesiana en el país es probable que existan, pero no lo pude confirmar.</p>` }
+      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>${MK.p} No se encontraron datos publicados sobre las VDB en la Argentina. Por la fuerte presencia salesiana en el país es probable que existan, pero no fue posible confirmarlo.</p>` }
     ],
     compartir:{
       frases:[["No te pido que los saques del mundo, sino que los preserves del mal.","Juan 17,15"],["Ustedes son la sal de la tierra.","Mateo 5,13"]],
@@ -191,7 +191,7 @@ Object.assign(FICHAS, {
       { id:"habito", titulo:"Hábito y vestimenta", estado:"v", html:`<p>Pueden usar uniforme o ropa de calle, y vivir en comunidad o solas. ${MK.v}</p>` },
       { id:"santos", titulo:"Santos vinculados", estado:"g", html:`<div class="saints"><div class="saint"><b>Siervo de Dios José Kentenich</b><span class="d">1885 – 1968</span><p>Fundador. Su causa de beatificación está abierta.</p><div class="tags"><span>Fundador</span></div></div><div class="saint"><b>Venerable Hna. Emilie Engel</b><span class="d">1893 – 1955 · Alemania</span><p>Una de las primeras Hermanas de María.</p><div class="tags"><span>Hermana de María</span></div></div></div><p class="note">Datos de conocimiento general.</p>` },
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<p>Para mujeres que conocen Schoenstatt y sienten el llamado a la consagración. El primer paso es acercarse a un santuario.</p>` },
-      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`<ul class="dots"><li><strong>Provincia Nazaret</strong>, con casa provincial en Nuevo Schoenstatt, Florencio Varela. ${MK.v}</li><li><strong>Centros en Buenos Aires.</strong> ${MK.v}</li></ul><p class="note">${MK.p} No sé si hay Hermanas de María viviendo en Mendoza. Ver la ficha de <a href="#schoenstatt">Schoenstatt</a> para el movimiento en la provincia.</p>` }
+      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`<ul class="dots"><li><strong>Provincia Nazaret</strong>, con casa provincial en Nuevo Schoenstatt, Florencio Varela. ${MK.v}</li><li><strong>Centros en Buenos Aires.</strong> ${MK.v}</li></ul><p class="note">${MK.p} No está confirmado si hay Hermanas de María viviendo en Mendoza. Ver la ficha de <a href="#schoenstatt">Schoenstatt</a> para el movimiento en la provincia.</p>` }
     ],
     compartir:{
       frases:[["Nuestros santuarios deben dar vida a los santuarios nacionales de los distintos países.","P. José Kentenich en Luján, 9 de junio de 1947 (traducción)"],["Hagan lo que él les diga.","Juan 2,5"]],
@@ -229,7 +229,7 @@ Object.assign(FICHAS, {
       { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>No usan hábito.</p>` },
       { id:"santos", titulo:"Santos vinculados", estado:"v", html:`<div class="saints"><div class="saint"><b>Venerable Tomás Morales</b><span class="d">1908 – 1994</span><p>Fundador. Venerable desde el 8 de noviembre de 2017. ${MK.v}</p><div class="tags"><span>Fundador</span></div></div><div class="saint"><b>San Ignacio de Loyola</b><span class="d">1491 – 1556</span><p>Padre espiritual. Ver <a href="#jesuitas">jesuitas</a>.</p><div class="tags"><span>Espiritualidad</span></div></div></div>` },
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<p>A través de sus grupos juveniles y colegios, principalmente en España.</p>` },
-      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>${MK.p} No encontré datos sobre presencia en la Argentina.</p>` }
+      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`<p>${MK.p} No se encontraron datos sobre presencia en la Argentina.</p>` }
     ],
     compartir:{
       frases:[["Hágase en mí según tu palabra.","Lucas 1,38"]],

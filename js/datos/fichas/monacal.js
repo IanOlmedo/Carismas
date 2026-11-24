@@ -108,7 +108,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>Santa Francisca Romana</b><span class="d">1384 – 1440 · Roma</span><p>Esposa y madre que vivió el espíritu benedictino como [[oblato|oblata]]. Patrona de los oblatos.</p><div class="tags"><span>Laica</span><span>Oblata</span></div></div>
           <div class="saint"><b>Beato Columba Marmion</b><span class="d">1858 – 1923 · Irlanda y Bélgica</span><p>Abad de Maredsous. Sus libros sobre Cristo como centro de la vida cristiana fueron muy leídos. Beatificado en 2000.</p><div class="tags"><span>Abad</span></div></div>
         </div>
-        <p class="note">Fechas y títulos de conocimiento general; no los verifiqué uno por uno hoy.</p>` },
+        <p class="note">Fechas y títulos de conocimiento general; no fueron verificados uno por uno.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -137,7 +137,7 @@ Object.assign(FICHAS, {
         <div class="place">
           <span class="eyebrow">Mendoza</span>
           <h3>Sin monasterio benedictino confirmado</h3>
-          <p style="margin-top:8px">No encontré ningún monasterio benedictino activo en Mendoza. ${MK.p} El más cercano en esa lista sería el de monjas de <strong>Nuestra Señora de la Fidelidad, en San Luis</strong>, pero no pude confirmar su situación actual. También puede haber oblatos benedictinos en Mendoza vinculados a monasterios de otras provincias; no encontré datos publicados.</p>
+          <p style="margin-top:8px">No se encontró ningún monasterio benedictino activo en Mendoza. ${MK.p} El más cercano en esa lista sería el de monjas de <strong>Nuestra Señora de la Fidelidad, en San Luis</strong>, pero no fue posible confirmar su situación actual. También puede haber oblatos benedictinos en Mendoza vinculados a monasterios de otras provincias; no se encontraron datos publicados.</p>
         </div>` }
     ],
     compartir:{
@@ -229,7 +229,7 @@ Object.assign(FICHAS, {
           <li><strong>La sencillez:</strong> liturgia propia, muy austera; ayuno y abstinencia de carne de por vida.</li>
           <li><strong>El domingo:</strong> comida en común y un rato de conversación fraterna. Una vez por semana hacen un largo paseo juntos por el campo, en el que sí conversan. ${MK.v}</li>
         </ul>
-        <p class="note">La abstinencia perpetua de carne y la duración exacta del oficio nocturno son de conocimiento general; no los verifiqué con los Estatutos actuales.</p>` },
+        <p class="note">La abstinencia perpetua de carne y la duración exacta del oficio nocturno son de conocimiento general; no fueron verificados con los Estatutos actuales.</p>` },
 
       { id:"mision", titulo:"Misión y apostolados", estado:"g", html:`
         <p>La misión de los cartujos es <strong>la oración y la intercesión ocultas</strong>. No buscan hacerse conocer: casi no reciben visitas ni ofrecen retiros. Creen que una vida entregada solo a Dios es fecunda para toda la Iglesia, aunque nadie la vea.</p>
@@ -247,7 +247,7 @@ Object.assign(FICHAS, {
           <li><strong>Los hermanos</strong> tienen variantes propias del hábito.</li>
           <li><strong>Las monjas</strong> visten de blanco con velo negro. Conservan un antiguo rito de consagración de vírgenes, en el que reciben signos como la estola, algo único en la Iglesia.</li>
         </ul>
-        <p class="note">Los detalles del hábito de los hermanos y del rito de las monjas son de conocimiento general; no los verifiqué con fuentes de la Orden.</p>` },
+        <p class="note">Los detalles del hábito de los hermanos y del rito de las monjas son de conocimiento general; no fueron verificados con fuentes de la Orden.</p>` },
 
       { id:"santos", titulo:"Santos vinculados", estado:"g", html:`
         <p>Los cartujos tienen pocos santos canonizados. Se suele explicar que la Orden no promueve causas de canonización de sus monjes, coherente con su vida escondida. ${MK.t}</p>
@@ -269,7 +269,7 @@ Object.assign(FICHAS, {
           <li><div><strong>[[votos-temporales|Votos temporales]].</strong> Varios años antes del compromiso definitivo.</div></li>
           <li><div><strong>[[votos-solemnes|Profesión solemne]].</strong> Entre la entrada y la profesión definitiva suelen pasar unos siete años.</div></li>
         </ol>
-        <p class="note">${MK.p} Las duraciones de cada etapa son aproximadas y de conocimiento general; no pude verificarlas con fuentes de la Orden.</p>
+        <p class="note">${MK.p} Las duraciones de cada etapa son aproximadas y de conocimiento general; no fue posible verificarlas con fuentes de la Orden.</p>
         <div class="cols" style="margin-top:16px">
           <div class="box"><h3>¿Y los laicos?</h3><p>Los cartujos no tienen orden tercera ni ofrecen retiros. Un laico puede unirse a su espíritu rezando en silencio, leyendo sus escritos y buscando momentos de soledad con Dios.</p></div>
           <div class="box"><h3>Para conocerlos</h3><p>El documental <em>El gran silencio</em> (2005), de Philip Gröning, muestra la vida diaria en la Gran Cartuja casi sin palabras. Es una gran puerta de entrada para un grupo.</p></div>
@@ -285,7 +285,7 @@ Object.assign(FICHAS, {
         <div class="place">
           <span class="eyebrow">Mendoza</span>
           <h3>Sin presencia cartuja</h3>
-          <p style="margin-top:8px">No hay cartujas en Mendoza. La Cartuja de San José, en Córdoba, es la única que encontré en el país.</p>
+          <p style="margin-top:8px">No hay cartujas en Mendoza. La Cartuja de San José, en Córdoba, es la única registrada en el país.</p>
         </div>` }
     ],
     compartir:{
@@ -348,7 +348,7 @@ Object.assign(FICHAS, {
           <li><strong>1664:</strong> el abad Armand de Rancé reforma la abadía de La Trapa, origen de los trapenses.</li>
           <li><strong>1892:</strong> se constituye la Orden Cisterciense de la Estricta Observancia.</li>
         </ul>
-        <p class="note">Fechas de conocimiento general; no las verifiqué hoy con una fuente puntual.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas con una fuente puntual.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"g", html:`
         <ol class="timeline">
@@ -432,7 +432,7 @@ Object.assign(FICHAS, {
           <h3>Monasterio de la Madre de Cristo</h3>
           <p style="margin-top:8px">Monjas trapenses. Fundado el 5 de febrero de 1973 desde el monasterio de Vitorchiano (Italia), con la ayuda de los monjes de Azul; abadía desde 1989. Producen y venden cuadros, chocolates, rosarios e íconos. ${MK.v}</p>
         </div>
-        <p class="note">${MK.p} No encontré presencia cisterciense en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontró presencia cisterciense en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -548,7 +548,7 @@ Object.assign(FICHAS, {
 
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`
         <p>El registro de la Orden lista iglesias en Brasil, Italia y Estados Unidos, y no menciona la Argentina. Los ermitaños de Monte Corona tienen casas en Colombia y Venezuela. ${MK.v}</p>
-        <p class="note">${MK.p} No encontré presencia camaldulense en la Argentina ni en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontró presencia camaldulense en la Argentina ni en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -599,7 +599,7 @@ Object.assign(FICHAS, {
         <ul class="dots">
           <li><strong>15 de octubre de 1373:</strong> el Papa, que entonces residía en Aviñón, concede la bula de fundación. Se construye el primer monasterio en Lupiana. ${MK.v}</li>
         </ul>
-        <p class="note">Las fuentes de conocimiento general suelen nombrar a Pedro Fernández Pecha entre los primeros ermitaños; no lo verifiqué. GCatholic da como año 1400, quizás por otra etapa de su organización; no sé a qué se debe la diferencia.</p>` },
+        <p class="note">Las fuentes de conocimiento general suelen nombrar a Pedro Fernández Pecha entre los primeros ermitaños; no fue verificado. GCatholic da como año 1400, quizás por otra etapa de su organización; no está claro a qué se debe la diferencia.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"v", html:`
         <ol class="timeline">
@@ -634,7 +634,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>Santa Paula</b><span class="d">347 – 404 · Roma y Belén</span><p>Discípula de Jerónimo; fundó monasterios en Belén.</p><div class="tags"><span>Monjas</span></div></div>
           <div class="saint"><b>Fray Manuel de la Sagrada Familia</b><span class="d">† 1936 · Paracuellos</span><p>Restaurador de la orden en 1925. ${MK.v}</p><div class="tags"><span>Restaurador</span></div></div>
         </div>
-        <p class="note">No sé si fray Manuel tiene una causa de beatificación abierta.</p>` },
+        <p class="note">No está confirmado si fray Manuel tiene una causa de beatificación abierta.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -725,7 +725,7 @@ Object.assign(FICHAS, {
           <li><strong>Misiones:</strong> Oberá (sede), Apóstoles, Posadas, San Vicente, Leandro Alem y otras capillas. ${MK.v}</li>
           <li><strong>Buenos Aires:</strong> sede de la eparquía ucraniana Santa María del Patrocinio. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré monjes basilianos en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontraron monjes basilianos en Mendoza.</p>` }
     ],
     compartir:{
       frases:[

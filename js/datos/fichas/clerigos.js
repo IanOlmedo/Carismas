@@ -31,7 +31,7 @@ Object.assign(FICHAS, {
           <li><strong>27 de septiembre de 1540:</strong> el papa Pablo III aprueba la Compañía de Jesús.</li>
           <li><strong>1556:</strong> Ignacio muere en Roma. La Compañía ya tenía alrededor de mil miembros. ${MK.g}</li>
         </ul>
-        <p class="note">Fechas de conocimiento general; no las verifiqué hoy con una fuente puntual.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas con una fuente puntual.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"g", html:`
         <ol class="timeline">
@@ -98,7 +98,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>San Alberto Hurtado</b><span class="d">1901 – 1952 · Chile</span><p>Jesuita chileno, fundador del Hogar de Cristo para los pobres. Canonizado en 2005.</p><div class="tags"><span>Sudamericano</span></div></div>
           <div class="saint"><b>Santa María Antonia de Paz y Figueroa</b><span class="d">1730 – 1799 · Santiago del Estero y Buenos Aires</span><p>Mama Antula: laica consagrada que, tras la expulsión de los jesuitas, recorrió el país a pie organizando Ejercicios Espirituales. Primera santa argentina, canonizada en 2024.</p><div class="tags"><span>Argentina</span><span>Laica ignaciana</span></div></div>
         </div>
-        <p class="note">Fechas de conocimiento general; no las verifiqué una por una hoy. Mama Antula no fue jesuita, pero es una figura central de la familia ignaciana en Argentina.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas una por una. Mama Antula no fue jesuita, pero es una figura central de la familia ignaciana en Argentina.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -195,7 +195,7 @@ Object.assign(FICHAS, {
           <li><strong>1591:</strong> Gregorio XIV la eleva a orden religiosa.</li>
           <li><strong>1614:</strong> muere en Roma. Es canonizado en 1746.</li>
         </ul>
-        <p class="note">Fechas de conocimiento general; no las verifiqué hoy con una fuente puntual.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas con una fuente puntual.</p>` },
 
       { id:"historia", titulo:"Historia y origen", estado:"g", html:`
         <ol class="timeline">
@@ -207,7 +207,7 @@ Object.assign(FICHAS, {
           <li><span class="y">1886</span><div class="ev"><b>Patrono de los enfermos</b>León XIII declara a San Camilo, junto con San Juan de Dios, patrono de los enfermos y los hospitales.</div></li>
           <li><span class="y">1930</span><div class="ev"><b>Patrono de la enfermería</b>Pío XI lo declara patrono de los enfermeros.</div></li>
         </ol>
-        <p class="note">Fechas de conocimiento general. Se suele decir que la cruz de los camilos inspiró a la Cruz Roja Internacional; no encontré evidencia firme de esa relación, así que tomalo como una coincidencia simbólica. ${MK.t}</p>` },
+        <p class="note">Fechas de conocimiento general. Se suele decir que la cruz de los camilos inspiró a la Cruz Roja Internacional; no se encontró evidencia firme de esa relación, así que conviene tomarla como una coincidencia simbólica. ${MK.t}</p>` },
 
       { id:"carisma", titulo:"Carisma principal", estado:"g", html:`
         <p>El [[carisma|carisma]] camiliano es <strong>servir a Cristo en los enfermos</strong>, con un amor tan concreto y tierno como el de una madre.</p>
@@ -249,7 +249,7 @@ Object.assign(FICHAS, {
           <div class="saint"><b>Beato Luis Tezza</b><span class="d">1841 – 1923 · Italia y Perú</span><p>Camilo, cofundador de las Hijas de San Camilo. Murió en Lima. Beatificado en 2001.</p><div class="tags"><span>Sudamérica</span></div></div>
           <div class="saint"><b>Beato Enrique Rebuschini</b><span class="d">1860 – 1938 · Italia</span><p>Camilo que vivió el servicio en lo escondido y cotidiano. Beatificado en 1997.</p><div class="tags"><span>Beato</span></div></div>
         </div>
-        <p class="note">Fechas de conocimiento general; no las verifiqué una por una hoy.</p>` },
+        <p class="note">Fechas de conocimiento general; no fueron verificadas una por una.</p>` },
 
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`
         <div class="cols">
@@ -268,7 +268,7 @@ Object.assign(FICHAS, {
 
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"p", html:`
         <p>La Orden de los Ministros de los Enfermos (Religiosos Camilos) figura en el registro de institutos de vida consagrada de la Secretaría de Culto de la Nación, lo que confirma su presencia en el país. ${MK.v}</p>
-        <p class="note">${MK.p} No encontré información confiable sobre dónde están hoy sus comunidades en Argentina ni sobre presencia camiliana en Mendoza. Es un dato a completar.</p>` }
+        <p class="note">${MK.p} No se encontró información confiable sobre dónde están hoy sus comunidades en Argentina ni sobre presencia camiliana en Mendoza. Es un dato a completar.</p>` }
     ],
     compartir:{
       frases:[
@@ -336,7 +336,7 @@ Object.assign(FICHAS, {
           <li><span class="y">1669</span><div class="ev"><b>Restauración</b>Vuelve a ser una orden religiosa.</div></li>
           <li><span class="y">2010</span><div class="ev"><b>Argentina</b>Se aprueba el estatuto de la Fraternidad Escolapia en el país. ${MK.v}</div></li>
         </ol>
-        <p class="note">Las fechas del siglo XVII, salvo 1617, son de conocimiento general. No sé en qué año llegaron los escolapios a la Argentina.</p>` },
+        <p class="note">Las fechas del siglo XVII, salvo 1617, son de conocimiento general. Falta confirmar en qué año llegaron los escolapios a la Argentina.</p>` },
 
       { id:"carisma", titulo:"Carisma principal", estado:"g", html:`
         <p>El carisma es <strong>evangelizar educando</strong> a los chicos y jóvenes, sobre todo a los pobres, uniendo fe y cultura: <em>Piedad y Letras</em>. Calasanz estaba convencido de que si se educa bien a un chico desde pequeño, se cambia su vida y se cambia la sociedad.</p>
@@ -378,7 +378,7 @@ Object.assign(FICHAS, {
           <li><strong>Córdoba:</strong> Colegio Santo Tomás. ${MK.v}</li>
           <li><strong>Otras ciudades:</strong> grupos de la Fraternidad en Rosario, Quimilí (Santiago del Estero) y Río Cuarto. ${MK.v}</li>
         </ul>
-        <p class="note">${MK.p} No encontré presencia escolapia en Mendoza.</p>` }
+        <p class="note">${MK.p} No se encontró presencia escolapia en Mendoza.</p>` }
     ],
     compartir:{
       frases:[
@@ -449,7 +449,7 @@ Object.assign(FICHAS, {
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<div class="cols"><div class="box"><h3>Como teatino</h3><p>Sacerdote en vida común.</p></div><div class="box"><h3>Como devoto</h3><p>La fiesta de San Cayetano, el 7 de agosto, es una gran ocasión para servir en las filas de peregrinos.</p></div></div>` },
       { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`
         <p>Los teatinos están en la Argentina desde 1946, en <strong>Buenos Aires</strong> y <strong>Corrientes</strong>. ${MK.v}</p>
-        <p class="note">${MK.p} No encontré comunidades teatinas en Mendoza, aunque la devoción a San Cayetano es muy fuerte en toda la Argentina.</p>` }
+        <p class="note">${MK.p} No se encontraron comunidades teatinas en Mendoza, aunque la devoción a San Cayetano es muy fuerte en toda la Argentina.</p>` }
     ],
     compartir:{
       frases:[["Busquen primero el Reino de Dios y su justicia, y todo lo demás se les dará por añadidura.","Mateo 6,33"],["Actualizar el carisma teatino, para responder a los retos actuales desde nuestra identidad.","Objetivo del capítulo general, citado por Francisco (2022)"]],
@@ -495,7 +495,7 @@ Object.assign(FICHAS, {
       { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>Sotana negra de clérigo.</p>` },
       { id:"santos", titulo:"Santos vinculados", estado:"g", html:`<div class="saints"><div class="saint"><b>San Antonio María Zaccaria</b><span class="d">1502 – 1539 · Italia</span><p>Fundador; médico y sacerdote.</p><div class="tags"><span>Fundador</span></div></div><div class="saint"><b>San Pablo</b><span class="d">s. I</span><p>Patrono e inspiración.</p><div class="tags"><span>Patrono</span></div></div></div>` },
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<p>Para varones llamados al sacerdocio, a través de su comunidad en Buenos Aires.</p>` },
-      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`<p><strong>Buenos Aires:</strong> iglesia San Antonio María Zaccaria. ${MK.v}</p><p class="note">${MK.p} No encontré presencia en Mendoza.</p>` }
+      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`<p><strong>Buenos Aires:</strong> iglesia San Antonio María Zaccaria. ${MK.v}</p><p class="note">${MK.p} No se encontró presencia en Mendoza.</p>` }
     ],
     compartir:{
       frases:[["Ya no vivo yo, es Cristo quien vive en mí.","Gálatas 2,20"],["El amor de Cristo nos apremia.","2 Corintios 5,14"]],
@@ -531,7 +531,7 @@ Object.assign(FICHAS, {
       { id:"habito", titulo:"Hábito y vestimenta", estado:"g", html:`<p>Sotana negra de clérigo.</p>` },
       { id:"santos", titulo:"Santos vinculados", estado:"g", html:`<div class="saints"><div class="saint"><b>San Jerónimo Emiliani</b><span class="d">1486 – 1537 · Venecia</span><p>Fundador. Patrono de los huérfanos.</p><div class="tags"><span>Fundador</span></div></div></div>` },
       { id:"formar-parte", titulo:"Cómo formar parte", estado:"g", html:`<p>En sus casas de Italia, Brasil, Filipinas, Estados Unidos o Australia, entre otros países.</p>` },
-      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`<p>GCatholic no lista iglesias somascas en la Argentina; sí en Brasil. ${MK.v}</p><p class="note">${MK.p} No sé si hay algún religioso somasco trabajando en el país.</p>` }
+      { id:"presencia", titulo:"Presencia en Argentina y Mendoza", estado:"v", html:`<p>GCatholic no lista iglesias somascas en la Argentina; sí en Brasil. ${MK.v}</p><p class="note">${MK.p} No está confirmado si hay algún religioso somasco trabajando en el país.</p>` }
     ],
     compartir:{
       frases:[["Lo que hicieron con el más pequeño de mis hermanos, conmigo lo hicieron.","Mateo 25,40"]],
