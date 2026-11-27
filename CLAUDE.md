@@ -35,8 +35,9 @@ js/datos/fichas/<familia>.js  Object.assign(FICHAS, {...}) con las fichas de esa
 js/datos/brujula.js        Brújula (#brujula): RASGOS, PREGUNTAS, AFINIDAD de cada ficha y SANTOS_BRUJULA
 js/datos/guia.js           GUIA: guía de discernimiento (#discernir), con secciones y fuentes como una ficha
 js/datos/oraciones.js      ORACIONES, MISTERIOS del Rosario y ROSARIO_PORQUE para la página Rezar (#rezar)
-js/datos/imagenes.js       IMG_SANTOS (nombre del santo -> archivo en img/santos/) e IMG_FICHA (retrato del encabezado)
+js/datos/imagenes.js       IMG_SANTOS (nombre del santo -> archivo en img/santos/), IMG_FICHA (retrato del encabezado) y ARTE
 img/santos/                Retratos (.jpg, 400 px), CREDITOS.md (origen de cada uno) y FALTAN.md (santos sin imagen)
+img/arte/                  Obras de Jesús y María para Rezar, la Guía y el Rosario, con su CREDITOS.md
 js/liturgia.js             LITURGIA: calendario litúrgico calculado (tiempo, semana, color, ciclos, salterio, misterios del día)
 js/app.js                  Render, rosetón, ruteo por hash, glosario emergente, Rezar y Rosario paso a paso
 js/buscador.js             Buscador: lupa flotante y panel lateral (fichas, familias, glosario y páginas)
@@ -69,6 +70,8 @@ Se abre con la lupa, `/` o Ctrl/Cmd + K. `npm run verificar` comprueba algunas b
 exactamente con una clave de `IMG_SANTOS`; si no, la inicial en el tono de la familia. `IMG_FICHA` pone el retrato
 desvanecido en el encabezado de la ficha (solo con una figura fundadora o central clara). `npm run verificar` avisa
 si falta un archivo o si un nombre no coincide con ningún santo del sitio.
+`ARTE` define las obras de Rezar (Pantocrátor), la Guía (Vocación de San Mateo) y una por cada tipo de misterio del
+Rosario, que aparece en arco sobre las cuentas (en celular no se muestra, para no achicar el rosario).
 
 **Vitral y pregunta del día:** el rosetón del inicio se enciende con las fichas leídas (cada familia en proporción)
 y con los días en que se terminó un Rosario (óculos dorados). Se guarda solo en el navegador de cada persona

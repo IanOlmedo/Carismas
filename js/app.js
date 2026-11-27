@@ -32,10 +32,13 @@ function retrato(n){
   return `<div class="s-img s-ini" aria-hidden="true"><span>${(r[0]||n[0]).toUpperCase()}</span></div>`;
 }
 const conRetratos = h => h.replace(/<div class="saint">(\s*)<b>([^<]+)<\/b>/g,(m,sp,n)=>`<div class="saint">${retrato(n)}<b>${n}</b>`);
+const figuraHero = (src, txt, cls='') => `<figure class="fh-retrato${cls}"><img src="${src}" alt="${txt}" decoding="async"><figcaption>${txt}</figcaption></figure>`;
 function retratoFicha(id){
   const n=typeof IMG_FICHA!=='undefined'&&IMG_FICHA[id], f=n&&IMG_SANTOS[n];
-  return f?`<figure class="fh-retrato"><img src="img/santos/${f}.jpg" alt="${n}" decoding="async"><figcaption>${n}</figcaption></figure>`:'';
+  return f?figuraHero(`img/santos/${f}.jpg`,n):'';
 }
+/* obra de arte (Jesús y María) para el encabezado de Rezar y de la Guía */
+const arteHero = k => { const a=ARTE[k]; return figuraHero(`img/arte/${a.f}.jpg`,a.t,' fh-arte').replace('decoding="async"',`decoding="async" style="object-position:${a.pos}"`); };
 const secIcon = id => ICONS[id] ? `<span class="sec-ic" aria-hidden="true">${ICONS[id]}</span>` : '';
 /* Marca como "media columna" las secciones cortas que van de a dos seguidas, para aprovechar el ancho
    sin cambiar el orden de lectura. */
@@ -289,8 +292,9 @@ function renderGuia(){
   const g = GUIA;
   document.title = 'Guía de discernimiento · Enciclopedia de Carismas';
   app.innerHTML = `
-  <section class="ficha-hero" data-fam="guia">
+  <section class="ficha-hero con-retrato" data-fam="guia">
     ${band('guia')}
+    ${arteHero('discernir')}
     <div class="fh-in">
       <div class="fh-title">
         <p class="crumb"><a href="#inicio">← Inicio</a></p>
@@ -393,8 +397,9 @@ function renderRezar(){
   const secs=[['hoy','Hoy en la liturgia'],['pregunta','Pregunta del día'],['rosario','El Rosario'],['mediodia',mediodia.titulo],['oraciones','Oraciones'],['horas','Liturgia de las Horas'],['fuentes','Fuentes']];
 
   app.innerHTML = `
-  <section class="ficha-hero" data-fam="rezar">
+  <section class="ficha-hero con-retrato" data-fam="rezar">
     ${band('rezar')}
+    ${arteHero('rezar')}
     <div class="fh-in">
       <div class="fh-title">
         <p class="crumb"><a href="#inicio">← Inicio</a></p>
@@ -543,13 +548,16 @@ function rosario(el, setHoy){
     <div class="ros-tabs" role="group" aria-label="Misterios">${ORDEN_MISTERIOS.map(k=>`<button type="button" class="ros-tab" data-set="${k}" aria-pressed="${k===set}" style="--th:${MISTERIOS[k].tono}">${MISTERIOS[k].nombre.replace('Misterios ','')}<small>${k===setHoy?'hoy':MISTERIOS[k].dias}</small></button>`).join('')}</div>
     <div class="ros-main">
       <div class="ros-card" id="rosCard" tabindex="-1"></div>
-      <div class="ros-svg">${svgRosario()}</div>
+      <div class="ros-svg"><figure class="ros-arte" aria-hidden="true"><img id="rosArte" alt="" decoding="async"><figcaption id="rosArteT"></figcaption></figure>${svgRosario()}</div>
     </div>
     <p class="note">Los misterios de cada día son los que propone Juan Pablo II en Rosarium Virginis Mariae (n. 38): ${ORDEN_MISTERIOS.map(k=>`${MISTERIOS[k].nombre.replace('Misterios ','').toLowerCase()}, ${MISTERIOS[k].dias}`).join('; ')}. La misma carta aclara que no es una regla rígida: se pueden cambiar según el tiempo litúrgico o lo que se esté viviendo.</p>`;
   const card=$('#rosCard');
   const pintar=()=>{
     el.querySelectorAll('.ros-tab').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===set)));
     el.style.setProperty('--th',MISTERIOS[set].tono);
+    const arte=ARTE[set], img=$('#rosArte');
+    if(arte&&img.dataset.set!==set){img.dataset.set=set;img.src=`img/arte/${arte.f}.jpg`;img.style.objectPosition=arte.pos;$('#rosArteT').textContent=arte.t;
+      img.classList.remove('entra');void img.offsetWidth;img.classList.add('entra');}
     const hechas=new Set(P.slice(0,fin?P.length:i).map(p=>p.b));
     el.querySelectorAll('[data-b]').forEach(c=>{c.classList.toggle('hecha',hechas.has(c.dataset.b));c.classList.toggle('on',!fin&&P[i].b===c.dataset.b);});
     if(fin){

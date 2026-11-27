@@ -658,3 +658,25 @@ a.hoy-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px -14px var(--in
   .fh-retrato img{opacity:.28}
   .fh-retrato figcaption{display:none}
 }
+
+/* =========================================================
+   OBRAS DE ARTE: encabezado de Rezar y de la Guía, ventana del Rosario
+   ========================================================= */
+/* las pinturas oscuras (Caravaggio, íconos) no se multiplican: se funden con opacidad */
+.fh-arte img{mix-blend-mode:normal;opacity:.62;filter:saturate(.9)}
+.fh-arte figcaption{max-width:60%;text-align:right}
+:root[data-theme="dark"] .fh-arte img{mix-blend-mode:normal;opacity:.42;filter:saturate(.85)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .fh-arte img{mix-blend-mode:normal;opacity:.42;filter:saturate(.85)}}
+@media (max-width:700px){.fh-arte img{opacity:.3}}
+
+/* sobre el rosario: una ventana en arco con la escena de los misterios, que se desvanece hacia las cuentas */
+.ros-arte{margin:0 auto 6px;width:78%;aspect-ratio:3/4;position:relative;padding:2px;border-radius:999px 999px 14px 14px;
+  background:linear-gradient(to bottom, oklch(0.62 0.12 var(--th)), transparent 90%)}
+.ros-arte img{display:block;width:100%;height:100%;object-fit:cover;border-radius:999px 999px 12px 12px;
+  -webkit-mask-image:linear-gradient(to bottom,#000 58%,transparent 100%);mask-image:linear-gradient(to bottom,#000 58%,transparent 100%)}
+.ros-arte img.entra{animation:ros-arte-in .7s ease both}
+@keyframes ros-arte-in{from{opacity:0;transform:scale(1.03)}to{opacity:1;transform:none}}
+.ros-arte figcaption{font-family:var(--f-display);font-size:11.5px;line-height:1.3;text-align:center;color:var(--muted);margin-top:-8px;position:relative}
+:root[data-theme="dark"] .ros-arte img{filter:brightness(.9) saturate(.9)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ros-arte img{filter:brightness(.9) saturate(.9)}}
+@media (max-width:760px){.ros-arte{display:none}}

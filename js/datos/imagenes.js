@@ -104,3 +104,14 @@ const IMG_FICHA = {
   lasalle: "San Juan Bautista de La Salle", pasionistas: "San Pablo de la Cruz",
   "ermitanos-diocesanos": "San Antonio Abad"
 };
+
+/* Obras de arte (dominio público, en img/arte/) para Rezar, la Guía y los misterios del Rosario.
+   pos: punto de la imagen que queda a la vista cuando se recorta. Origen: img/arte/CREDITOS.md. */
+const ARTE = {
+  rezar:     { f: "pantocrator",       t: "Cristo Pantocrátor · Sinaí, s. VI", pos: "50% 20%" },
+  discernir: { f: "vocacion-de-mateo", t: "La vocación de San Mateo · Caravaggio", pos: "70% 30%" },
+  gozosos:   { f: "anunciacion",       t: "La Anunciación · Armenia, s. XIII",pos: "50% 42%" },
+  luminosos: { f: "transfiguracion",   t: "La Transfiguración · Rafael",pos: "50% 6%" },
+  dolorosos: { f: "crucifixion",       t: "La Crucifixión · Rafael",pos: "50% 22%" },
+  gloriosos: { f: "asuncion",          t: "La Asunción · Tiziano",pos: "50% 24%" }
+};

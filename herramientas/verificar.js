@@ -162,6 +162,13 @@ const path = require('path');
   for (const [n, f] of Object.entries(ret.santos)) if (!fs.existsSync(path.resolve(__dirname, '..', 'img', 'santos', f + '.jpg'))) errores.push(`Retratos: falta img/santos/${f}.jpg (${n})`);
   if (ret.sinUso.length) errores.push('Retratos: nombres que no figuran en ninguna ficha ni en la Brújula: ' + ret.sinUso.join(', '));
   if (ret.fichas.length) errores.push('Retratos: IMG_FICHA con ficha o santo inexistente: ' + ret.fichas.join(', '));
+  for (const [k, a] of Object.entries(await page.evaluate(() => ARTE)))
+    if (!fs.existsSync(path.resolve(__dirname, '..', 'img', 'arte', a.f + '.jpg'))) errores.push(`Arte: falta img/arte/${a.f}.jpg (${k})`);
+  for (const h of ['rezar', 'discernir']) {
+    await page.evaluate(x => (location.hash = x), h);
+    await page.waitForTimeout(60);
+    if (!(await page.$('.ficha-hero .fh-arte img'))) errores.push(`Arte: ${h} no muestra la obra del encabezado`);
+  }
   await page.evaluate(() => (location.hash = 'franciscanos'));
   await page.waitForTimeout(60);
   if (await page.$$eval('#s-santos .s-img img', x => x.length) < 3) errores.push('Retratos: la ficha de franciscanos no muestra las imágenes de sus santos');
