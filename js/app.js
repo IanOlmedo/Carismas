@@ -23,6 +23,19 @@ const ICONS = {
   "formar-parte": `<svg viewBox="0 0 20 20"><path d="M6 18V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v14"/><path d="M4 18h12"/><circle cx="12" cy="11" r=".9" fill="currentColor" stroke="none"/></svg>`,
   presencia: `<svg viewBox="0 0 20 20"><path d="M10 18S4 11.5 4 7.5a6 6 0 0 1 12 0C16 11.5 10 18 10 18Z"/><circle cx="10" cy="7.5" r="2"/></svg>`
 };
+/* Retrato de un santo en arco de vitral; si no hay imagen, la inicial en el tono de la familia. */
+const PREFIJOS = /^(San|Santa|Santo|Santos|Beato|Beata|Beatos|Beatas|Venerable|Siervo de Dios|Sierva de Dios|Cardenal|Mons\.|P\.|Fray|Hna\.|La|El|Los|Las)\s+/;
+function retrato(n){
+  n=n.trim(); const f=typeof IMG_SANTOS!=='undefined'&&IMG_SANTOS[n];
+  if(f) return `<div class="s-img"><img src="img/santos/${f}.jpg" alt="" loading="lazy" decoding="async"></div>`;
+  let r=n; while(PREFIJOS.test(r)) r=r.replace(PREFIJOS,'');
+  return `<div class="s-img s-ini" aria-hidden="true"><span>${(r[0]||n[0]).toUpperCase()}</span></div>`;
+}
+const conRetratos = h => h.replace(/<div class="saint">(\s*)<b>([^<]+)<\/b>/g,(m,sp,n)=>`<div class="saint">${retrato(n)}<b>${n}</b>`);
+function retratoFicha(id){
+  const n=typeof IMG_FICHA!=='undefined'&&IMG_FICHA[id], f=n&&IMG_SANTOS[n];
+  return f?`<figure class="fh-retrato"><img src="img/santos/${f}.jpg" alt="${n}" decoding="async"><figcaption>${n}</figcaption></figure>`:'';
+}
 const secIcon = id => ICONS[id] ? `<span class="sec-ic" aria-hidden="true">${ICONS[id]}</span>` : '';
 /* Marca como "media columna" las secciones cortas que van de a dos seguidas, para aprovechar el ancho
    sin cambiar el orden de lectura. */
@@ -199,8 +212,9 @@ function renderFicha(id){
   document.title = x.nombre + ' · Enciclopedia de Carismas';
   const c = x.compartir;
   app.innerHTML = `
-  <section class="ficha-hero" data-fam="${x.familia}">
+  <section class="ficha-hero${IMG_FICHA[id]?' con-retrato':''}" data-fam="${x.familia}">
     ${band(x.familia)}
+    ${retratoFicha(id)}
     <div class="fh-in">
       <div class="fh-title">
         <p class="crumb"><a href="#fam-${f.id}">← ${f.nombre}</a></p>
@@ -225,7 +239,7 @@ function renderFicha(id){
       ${pairUp(x.secciones).map(s=>`
         <section class="sec${s.half?' half':''}" id="s-${s.id}">
           <header>${secIcon(s.id)}<h2>${s.titulo}</h2>${MK[s.estado]}</header>
-          ${terms(s.html)}
+          ${conRetratos(terms(s.html))}
         </section>`).join('')}
 
       <section class="sec" id="s-compartir" style="max-width:none">
@@ -667,7 +681,7 @@ function renderBrujula(){
       <h2 class="bq-h">Santos que se parecen a vos</h2>
       <div class="saints">${santos.map(x=>{const c=enComun(x);return `
         <div class="saint"${x.ficha?` data-fam="${FICHAS[x.ficha].familia}"`:''}>
-          <b>${x.n}</b><span class="d">${x.d}</span>
+          ${retrato(x.n)}<b>${x.n}</b><span class="d">${x.d}</span>
           <p>${x.t} ${marca(x)}</p>
           ${c.length?`<div class="bq-why"><b>Por qué se parece a vos</b><p>${x.s==='p'?'Tienen':'Tiene'} en común con vos ${lista(c.map(d=>minus(RASGOS[d][0])))}.</p></div>`:''}
           ${x.ficha?`<a class="bq-mini" href="#${x.ficha}">Ver la ficha: ${FICHAS[x.ficha].nombre} →</a>`:''}

@@ -622,3 +622,39 @@ a.hoy-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px -14px var(--in
   .bus-head{padding:14px 12px 10px}
 }
 @media (min-width:900px){.bus{top:calc(env(safe-area-inset-top,0px) + 68px)}}
+
+/* =========================================================
+   RETRATOS DE SANTOS: arco de vitral con degradado
+   ========================================================= */
+/* en las tarjetas: un arco con filete dorado que se desvanece hacia abajo junto con la imagen */
+.s-img{width:104px;height:132px;margin:0 auto 12px;padding:2px;border-radius:52px 52px 12px 12px;
+  background:linear-gradient(to bottom, var(--gold), color-mix(in oklch, var(--gold) 0%, transparent) 92%)}
+.s-img img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 18%;border-radius:50px 50px 10px 10px;
+  -webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 100%);mask-image:linear-gradient(to bottom,#000 62%,transparent 100%);
+  filter:saturate(.92) contrast(1.02)}
+/* sin imagen: la inicial en el tono de la familia, con el mismo arco */
+.s-ini span{display:grid;place-items:center;width:100%;height:100%;border-radius:50px 50px 10px 10px;
+  font-family:var(--f-display);font-size:44px;line-height:1;color:var(--fam-ink);
+  background:radial-gradient(120% 90% at 50% 20%, var(--fam-tint), color-mix(in oklch, var(--fam-tint) 0%, var(--surface)) 80%);
+  -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);mask-image:linear-gradient(to bottom,#000 55%,transparent 100%)}
+.s-ini{background:linear-gradient(to bottom, var(--fam-line), transparent 92%)}
+.saint{padding-top:16px!important}
+:root[data-theme="dark"] .s-img img{filter:saturate(.85) brightness(.92)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .s-img img{filter:saturate(.85) brightness(.92)}}
+
+/* en el encabezado de la ficha: el retrato del fundador, grande y desvanecido hacia el texto */
+.ficha-hero{position:relative}
+.fh-in{position:relative;z-index:1}
+.fh-retrato{position:absolute;top:18px;right:0;bottom:0;margin:0;width:min(44%,440px);pointer-events:none;z-index:0;display:flex;justify-content:flex-end}
+.fh-retrato img{display:block;height:100%;width:auto;max-width:100%;object-fit:cover;object-position:50% 15%;opacity:.5;mix-blend-mode:multiply;filter:sepia(.25) saturate(.8);
+  -webkit-mask-image:linear-gradient(to left,#000 35%,transparent 100%),linear-gradient(to bottom,#000 45%,transparent 100%);
+  -webkit-mask-composite:source-in;mask-image:linear-gradient(to left,#000 35%,transparent 100%),linear-gradient(to bottom,#000 45%,transparent 100%);mask-composite:intersect}
+.fh-retrato figcaption{position:absolute;right:clamp(18px,4vw,40px);top:14px;font-family:var(--f-display);font-size:12.5px;letter-spacing:.04em;color:var(--fam-ink);opacity:.75}
+:root[data-theme="dark"] .fh-retrato img{mix-blend-mode:luminosity;opacity:.32;filter:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .fh-retrato img{mix-blend-mode:luminosity;opacity:.32;filter:none}}
+.con-retrato .fh-side{background:color-mix(in oklch, var(--surface) 88%, transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+@media (max-width:700px){
+  .fh-retrato{width:58%;bottom:auto;height:340px}
+  .fh-retrato img{opacity:.28}
+  .fh-retrato figcaption{display:none}
+}

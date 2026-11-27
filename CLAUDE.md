@@ -17,7 +17,9 @@ para preparar charlas y encuentros. La definición del propósito aparece arriba
 4. **Citas:** solo Biblia, documentos oficiales o frases muy conocidas; si la autoría es dudosa, poner "Atribuida a…".
 5. **Temas delicados** (controversias, abusos, causas judiciales): tono equilibrado y factual, con fuentes; nunca presentar como modelo a alguien condenado.
 6. **Mendoza:** cuando no se encuentra presencia, decirlo y sugerir consultar a la Vicaría para la Vida Consagrada o al Arzobispado.
-7. **Imágenes:** no usar imágenes de internet. Ian va a aportar las suyas (pendiente).
+7. **Imágenes:** solo retratos de santos de **dominio público o CC0**, con su origen anotado en `img/santos/CREDITOS.md`
+   (no se muestra en el sitio) y revisando a mano que cada imagen represente al santo correcto. Ninguna imagen de
+   origen desconocido, con marca de agua o sin licencia. No usar fotos de personas vivas.
 8. Precisión antes que elocuencia; tono humano y simple.
 
 ## Estructura del proyecto
@@ -33,6 +35,8 @@ js/datos/fichas/<familia>.js  Object.assign(FICHAS, {...}) con las fichas de esa
 js/datos/brujula.js        Brújula (#brujula): RASGOS, PREGUNTAS, AFINIDAD de cada ficha y SANTOS_BRUJULA
 js/datos/guia.js           GUIA: guía de discernimiento (#discernir), con secciones y fuentes como una ficha
 js/datos/oraciones.js      ORACIONES, MISTERIOS del Rosario y ROSARIO_PORQUE para la página Rezar (#rezar)
+js/datos/imagenes.js       IMG_SANTOS (nombre del santo -> archivo en img/santos/) e IMG_FICHA (retrato del encabezado)
+img/santos/                Retratos (.jpg, 400 px), CREDITOS.md (origen de cada uno) y FALTAN.md (santos sin imagen)
 js/liturgia.js             LITURGIA: calendario litúrgico calculado (tiempo, semana, color, ciclos, salterio, misterios del día)
 js/app.js                  Render, rosetón, ruteo por hash, glosario emergente, Rezar y Rosario paso a paso
 js/buscador.js             Buscador: lupa flotante y panel lateral (fichas, familias, glosario y páginas)
@@ -40,7 +44,7 @@ herramientas/verificar.js  Chequeo automático con Playwright
 ```
 
 No hay módulos ES a propósito: el sitio tiene que abrir con doble clic (file://). El orden de los `<script>` importa:
-`marcas` → `glosario` → `familias` → `fichas/_base` → fichas por familia → `brujula` → `guia` → `oraciones` → `liturgia` → `app` → `buscador`.
+`marcas` → `glosario` → `familias` → `fichas/_base` → fichas por familia → `brujula` → `guia` → `oraciones` → `imagenes` → `liturgia` → `app` → `buscador`.
 
 **Brújula:** cada ficha nueva tiene que sumarse a `AFINIDAD` en `js/datos/brujula.js` (si no, `npm run verificar` avisa).
 Los santos sin ficha van con datos prudentes y se muestran como "conocimiento general".
@@ -60,6 +64,11 @@ enlaces a las lecturas (Ciudad Redonda, Vatican News) y a la Liturgia de las Hor
 ficha). Pesa más el nombre, el nombre oficial (`latin`), las siglas (de `datos`) y los santos (`<div class="saint"><b>`);
 después la tarjeta, los datos, el resumen y el texto de las secciones. Ignora tildes y mayúsculas y tolera un error de tipeo.
 Se abre con la lupa, `/` o Ctrl/Cmd + K. `npm run verificar` comprueba algunas búsquedas conocidas.
+
+**Retratos:** las tarjetas `.saint` (fichas y Brújula) muestran el retrato en arco si el nombre del `<b>` coincide
+exactamente con una clave de `IMG_SANTOS`; si no, la inicial en el tono de la familia. `IMG_FICHA` pone el retrato
+desvanecido en el encabezado de la ficha (solo con una figura fundadora o central clara). `npm run verificar` avisa
+si falta un archivo o si un nombre no coincide con ningún santo del sitio.
 
 **Vitral y pregunta del día:** el rosetón del inicio se enciende con las fichas leídas (cada familia en proporción)
 y con los días en que se terminó un Rosario (óculos dorados). Se guarda solo en el navegador de cada persona
@@ -156,7 +165,7 @@ npm run servir                    # servidor local opcional (también abre con d
 
 ## Pendientes
 
-- Agregar las imágenes de santos de Ian (carpeta `img/` a crear; definir formato y licencia).
+- Completar los retratos que faltan (ver `img/santos/FALTAN.md`).
 - Verificar la presencia en Mendoza de las fichas marcadas "sin confirmar".
 - Publicar el sitio (por ejemplo, GitHub Pages).
 - Revisión general de datos marcados como "conocimiento general".

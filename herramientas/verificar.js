@@ -151,6 +151,21 @@ const path = require('path');
   if (!vit.hoy) errores.push('Inicio: falta la franja "Hoy"');
   await page.evaluate(() => localStorage.clear());
 
+  // Retratos: cada imagen existe, cada nombre corresponde a un santo del sitio y las tarjetas los muestran.
+  const ret = await page.evaluate(() => {
+    const nombres = new Set(SANTOS_BRUJULA.map(s => s.n));
+    for (const f of Object.values(FICHAS)) for (const s of f.secciones) for (const m of s.html.matchAll(/<div class="saint">\s*<b>([^<]+)<\/b>/g)) nombres.add(m[1].trim());
+    return { santos: IMG_SANTOS, sinUso: Object.keys(IMG_SANTOS).filter(n => !nombres.has(n)),
+      fichas: Object.entries(IMG_FICHA).filter(([id, n]) => !FICHAS[id] || !IMG_SANTOS[n]).map(([id]) => id) };
+  });
+  const fs = require('fs');
+  for (const [n, f] of Object.entries(ret.santos)) if (!fs.existsSync(path.resolve(__dirname, '..', 'img', 'santos', f + '.jpg'))) errores.push(`Retratos: falta img/santos/${f}.jpg (${n})`);
+  if (ret.sinUso.length) errores.push('Retratos: nombres que no figuran en ninguna ficha ni en la Brújula: ' + ret.sinUso.join(', '));
+  if (ret.fichas.length) errores.push('Retratos: IMG_FICHA con ficha o santo inexistente: ' + ret.fichas.join(', '));
+  await page.evaluate(() => (location.hash = 'franciscanos'));
+  await page.waitForTimeout(60);
+  if (await page.$$eval('#s-santos .s-img img', x => x.length) < 3) errores.push('Retratos: la ficha de franciscanos no muestra las imágenes de sus santos');
+
   // Buscador: encuentra por nombre oficial, sigla y santo; se abre y no desborda en celular.
   const bus = await page.evaluate(() => {
     const out = [], primera = q => (BUSCADOR.buscar(q).grupos.find(g => g[0] === 'Fichas') || [, []])[1][0]?.e.id;
