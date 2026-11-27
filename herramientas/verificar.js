@@ -151,6 +151,21 @@ const path = require('path');
   if (!vit.hoy) errores.push('Inicio: falta la franja "Hoy"');
   await page.evaluate(() => localStorage.clear());
 
+  // Buscador: encuentra por nombre oficial, sigla y santo; se abre y no desborda en celular.
+  const bus = await page.evaluate(() => {
+    const out = [], primera = q => (BUSCADOR.buscar(q).grupos.find(g => g[0] === 'Fichas') || [, []])[1][0]?.e.id;
+    for (const [q, id] of [['Compañía de Jesús', 'jesuitas'], ['sj', 'jesuitas'], ['OFM', 'franciscanos'], ['Santa Teresita', 'carmelitas'], ['franciscnos', 'franciscanos']])
+      if (primera(q) !== id) out.push(`Buscador: "${q}" no trae primero "${id}" (trae "${primera(q)}")`);
+    return out;
+  });
+  errores.push(...bus);
+  await page.click('#busBtn');
+  await page.fill('#busQ', 'teresa');
+  await page.waitForTimeout(300);
+  if (!(await page.$$('.bus-it')).length) errores.push('Buscador: no muestra resultados en pantalla');
+  if (await page.evaluate(() => document.documentElement.scrollWidth) > 390) errores.push('Buscador: desborda en celular');
+  await page.keyboard.press('Escape'); await page.keyboard.press('Escape');
+
   console.log(`${ids.length} fichas revisadas.`);
   if (errores.length) { console.log('Problemas:\n- ' + errores.join('\n- ')); process.exitCode = 1; }
   else console.log('Todo en orden.');
